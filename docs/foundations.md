@@ -63,6 +63,15 @@ estimate is updated, and how it decides the assistance permitted.*
 
 ## 7. Evaluation
 
+Settled so far:
+- Three conditions: SkillLayer, fixed restriction, unrestricted AI (0007).
+- Primary outcome: code reading and tracing; secondary: syntax; task
+  completion reported, not claimed (0008–0010).
+- Tracing pre-test and post-test, with items independent of the in-tool
+  evidence (0011, 0012).
+- All conditions answer the same in-tool tracing checkpoints; only SkillLayer
+  uses them to adjust assistance (0013).
+
 *How we would know the claim is true. Conditions compared, measures, tasks,
 participants, and what result would count against the claim.*
 

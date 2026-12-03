@@ -37,9 +37,10 @@ Each entry: date, what was done, decisions made, and what is next.
   course; pre-test of tracing skill.
 - 0012: research question plus a sub-question on the estimate's agreement
   with an independent test.
+- 0013: same in-tool tracing checkpoints in all conditions; only SkillLayer
+  adapts to them.
 
 **Next**
-- Whether in-tool tracing checkpoints confound the comparison, then
-  definitions.
+- Definitions, starting with "assistance level".
 - At the next supervisor meeting: does decision 0002 (no ethics approval)
   still hold (open question 18)?

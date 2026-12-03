@@ -58,12 +58,14 @@ In the user's words, summarised:
   introductory Python course; pre-test of tracing skill in every condition.
 - **Decision 0012** accepted: research question plus one sub-question on
   whether the in-tool estimate agrees with an independent tracing test.
+- **Decision 0013** accepted: all conditions answer the same in-tool tracing
+  checkpoints; only SkillLayer adapts to them.
 - Started `docs/progress-log.md`, one entry per session.
 
 ## Next
 
-Whether in-tool tracing checkpoints confound the comparison (raised by
-Claude, not yet decided), then definitions (§5).
+Definitions (`foundations.md` §5), starting with "assistance level": what
+SkillLayer actually varies.
 
 Waiting on the user: raise open question 18 (does 0002, no ethics approval,
 still hold?) with the supervisor at the next meeting. Foundations work
