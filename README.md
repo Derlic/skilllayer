@@ -1,51 +1,18 @@
-# SkillLayer Policy Engine
+# SkillLayer
 
-Backend policy engine for governing AI assistance with Bayesian Knowledge Tracing
-and an XState v5 policy machine.
+Final-year undergraduate project. SkillLayer regulates how much AI coding
+assistance a developer receives, based on evidence of what they can already do,
+so that AI use does not erode their skills or the quality of their code.
 
-## Requirements
+## Status
 
-- Node.js 20+
-- A Supabase project
+The project is being rebuilt from first principles. There is no code yet: it
+will be written once the foundations are settled.
 
-## Setup
-
-```bash
-npm install
-cp .env.example .env
-```
-
-Set `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` in `.env`, then apply
-`supabase/migrations/001_initial_schema.sql` in the Supabase SQL editor or
-through the Supabase CLI.
-
-Run the development server:
-
-```bash
-npm run dev
-```
-
-Build and run the compiled server:
-
-```bash
-npm run build
-npm start
-```
-
-## Assist API
-
-`POST /api/v1/assist`
-
-```json
-{
-  "userId": "00000000-0000-0000-0000-000000000000",
-  "context": {
-    "currentFileContext": "const result = await fetch(url)",
-    "userPrompt": "Why is this async call slow?"
-  },
-  "requestedAssistanceLevel": 6
-}
-```
-
-The response includes the detected abstraction layer, macro-state, current
-mastery score, permitted level, and whether a Socratic checkpoint is required.
+- `docs/foundations.md` — problem, claim, research question, scope, skill
+  model and evaluation.
+- `docs/decisions/` — settled decisions, one per file.
+- `docs/open-questions.md` — what is still undecided.
+- `docs/references.md` — verified literature.
+- `docs/legacy.md` — the earlier prototype, kept under the git tag
+  `legacy-prototype`.

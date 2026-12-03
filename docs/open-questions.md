@@ -27,9 +27,16 @@ move it into a decision record and delete it here.
 7. **How is the score updated?** BKT, PFA, something simpler? Choose after 5
    and 6, not before.
 
+8. **Should syntax be split into sub-skills** (indentation, delimiters,
+   keywords), each estimated separately? Tried in the legacy prototype (see
+   `docs/legacy.md`); the split itself was never justified.
+9. **Are the legacy intervention ideas worth keeping?** The skeleton-first gate
+   (developer writes the structure before AI fills the body) and cloze
+   completion (AI output with tokens removed). Each needs a source or a clear
+   argument for why it builds or preserves skill. Decide after 5 and 6.
+
 ## Practical
 
-8. **Push access to the repo.** This session cloned the repo read-only. Work
-   here is lost when the session ends unless it is pushed.
-9. **Dissertation format.** LaTeX or Word? Does UCL or your department give a
-   template and a word limit?
+10. **Dissertation format.** LaTeX or Word? Does UCL or your department give a
+    template and a word limit? (`FYProjectGuidelines.pdf` and
+    `project_report.tex` sit next to the repo and may already answer this.)

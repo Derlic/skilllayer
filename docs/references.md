@@ -65,9 +65,11 @@ Dreyfus, S. E., & Dreyfus, H. L. (1980). *A Five-Stage Model of the Mental Activ
 
 - Your Dreyfus-to-macro-state mapping is set aside. If you cite Dreyfus at all, note that the five stages lack empirical support (Gobet & Chassy, 2009).
 
-## 8. Corbett & Anderson (1994) — Correct as far as I know (not web-checked this session)
+## 8. Corbett & Anderson (1994) — Verified
 
 Corbett, A. T., & Anderson, J. R. (1994). Knowledge tracing: Modeling the acquisition of procedural knowledge. *User Modeling and User-Adapted Interaction*, 4(4), 253–278. https://doi.org/10.1007/BF01099821
+
+- Checked against Crossref (DOI 10.1007/BF01099821) on 2026-12-03: title, authors, journal, volume, issue and pages match. Crossref gives the issue date as 1995; the paper is conventionally cited as 1994. Check the year on the Springer page before final submission.
 
 ## 9. Pavlik, Cen & Koedinger (2009) — Fixed
 

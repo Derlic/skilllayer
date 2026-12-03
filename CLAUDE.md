@@ -11,8 +11,10 @@ The project is being rebuilt from first principles. The earlier material was
 largely AI-generated (Gemini) and contained invented citations and conflicting
 designs.
 
-- `src/`, `supabase/` and `spec-*.md` are a **legacy prototype**. Do not treat
-  anything in them as a design decision. They may be deleted or rewritten.
+- The earlier prototype (policy engine, Supabase schema, syntax v1) has been
+  removed from the tree (decision 0003). It survives only under the git tag
+  `legacy-prototype`, summarised in `docs/legacy.md`. Do not reuse its code,
+  numbers or structure without a new decision record.
 - Only what is in `docs/decisions/` is settled. Everything else is open.
 - `docs/foundations.md` is the working foundation of the dissertation.
 
@@ -49,7 +51,13 @@ dimensions, the Dreyfus-to-macro-state mapping, and the 4 macro-states.
 - `docs/decisions/` — one short file per settled decision, numbered.
 - `docs/open-questions.md` — unresolved questions, with whose call each is.
 - `docs/references.md` — verified literature with notes and BibTeX.
-- `src/`, `supabase/`, `spec-*.md` — legacy prototype (see above).
+- `docs/legacy.md` — what the removed prototype did, its known problems, and
+  ideas from it that are open questions.
+
+## Git
+
+- Work on the `foundations` branch; merge into `main` when a piece of work is
+  done, so `main` always shows the current state.
 
 ## Commands
 
