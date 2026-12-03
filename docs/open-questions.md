@@ -38,6 +38,11 @@ move it into a decision record and delete it here.
    Writing code that parses first time? Reading syntax correctly?
 8. **What counts as evidence?** If the AI writes the code, what observable
    behaviour still tells you about the developer's syntax skill?
+8a. **Are in-tool checkpoints evidence of skill or of momentary performance?**
+   KLI (Koedinger et al., 2012) says success right after instruction is weaker
+   evidence than success on a delayed task. A checkpoint answered straight
+   after AI help may show the help, not the skill. Raise when defining
+   "evidence".
 9. **How is the score updated?** BKT, PFA, something simpler? Choose after 7
    and 8, not before.
 10. **Should syntax be split into sub-skills** (indentation, delimiters,

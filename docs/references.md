@@ -69,6 +69,7 @@ Dreyfus, S. E., & Dreyfus, H. L. (1980). *A Five-Stage Model of the Mental Activ
 
 Corbett, A. T., & Anderson, J. R. (1994). Knowledge tracing: Modeling the acquisition of procedural knowledge. *User Modeling and User-Adapted Interaction*, 4(4), 253–278. https://doi.org/10.1007/BF01099821
 
+- Content not yet read: the authors' lab copy timed out and the publisher copy is closed (2026-12-03). Do not describe what the model estimates from this entry until it has been read.
 - Checked against Crossref (DOI 10.1007/BF01099821) on 2026-12-03: title, authors, journal, volume, issue and pages match. Crossref gives the issue date as 1995; the paper is conventionally cited as 1994. Check the year on the Springer page before final submission.
 
 ## 9. Pavlik, Cen & Koedinger (2009) — Fixed
@@ -162,6 +163,16 @@ Xie, B., Loksa, D., Nelson, G. L., Davidson, M. J., Dong, D., Kwik, H., Tan, A. 
 - Details checked against Crossref; abstract read through OpenAlex, 2026-12-03.
 - What it says (from the abstract): it proposes four skills that novices learn incrementally, with **tracing** listed first and treated as a distinct skill. The other three are writing syntax, comprehending templates and writing code with templates. An exploratory mixed-methods study found that teaching the skills incrementally improved completion and error rates and post-test understanding.
 - Limits: exploratory study; it supports tracing as a separate, teachable skill, not a causal effect of tracing on writing.
+
+## 22. Koedinger, Corbett & Perfetti (2012) — Verified, read in full
+
+Koedinger, K. R., Corbett, A. T., & Perfetti, C. (2012). The Knowledge-Learning-Instruction Framework: Bridging the Science-Practice Chasm to Enhance Robust Student Learning. *Cognitive Science*, 36(5), 757–798. https://doi.org/10.1111/j.1551-6709.2012.01245.x
+
+- Details checked against Crossref. Read on 2026-12-03 from the authors' final version (CMU repository on figshare, labelled "Authors' final version"). Page numbers below are not given; quote from the journal version before final submission.
+- Defines a knowledge component (KC) as "an acquired unit of cognitive function or structure that can be inferred from performance on a set of related tasks". These tasks are called assessment events. The term is used broadly and covers "concept, principle, fact, or skill".
+- KCs and learning events are unobservable; "Knowledge Components cause student performances, which can be observed in Assessment Events". "All KCs ... are not directly observable and multiple Assessment Events (AEs) are needed to infer" whether a KC has been acquired.
+- Timing matters: success right after instruction is "weaker evidence of robust learning than success on a delayed AE". Learning is robust when it lasts, transfers to new situations or speeds up later learning.
+- Use: the source for treating skill as inferred rather than observed (open question on the definition of skill), and a caution on what in-tool checkpoints can show.
 
 ---
 
@@ -382,5 +393,16 @@ Xie, B., Loksa, D., Nelson, G. L., Davidson, M. J., Dong, D., Kwik, H., Tan, A. 
   pages   = {205--253},
   year    = {2019},
   doi     = {10.1080/08993408.2019.1565235}
+}
+
+@article{koedinger2012kli,
+  title   = {The Knowledge-Learning-Instruction Framework: Bridging the Science-Practice Chasm to Enhance Robust Student Learning},
+  author  = {Koedinger, Kenneth R. and Corbett, Albert T. and Perfetti, Charles},
+  journal = {Cognitive Science},
+  volume  = {36},
+  number  = {5},
+  pages   = {757--798},
+  year    = {2012},
+  doi     = {10.1111/j.1551-6709.2012.01245.x}
 }
 ```
