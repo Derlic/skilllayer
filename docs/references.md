@@ -105,6 +105,66 @@ Harel, D. (1987). Statecharts: A visual formalism for complex systems. *Science 
 
 ---
 
+## 14. Barnes (2005) — Verified (open question 14)
+
+Barnes, T. (2005). The Q-matrix Method: Mining Student Response Data for Knowledge. AAAI 2005 workshop paper, AAAI Technical Report WS-05-02. https://www.aaai.org/Papers/Workshops/2005/WS-05-02/WS05-02-006.pdf
+
+- Checked 2026-12-03 by reading the full text from aaai.org. The workshop's exact title and the paper's page numbers are not printed in the PDF, so check them on the AAAI proceedings index before final submission.
+- What it says: a q-matrix is "a binary matrix showing the relationship between test items and latent or underlying attributes, or concepts". It holds a one where a question relates to a concept and a zero where it does not. Barnes credits the idea to Tatsuoka's rule-space work (Tatsuoka, 1983; Birenbaum et al., 1993). The paper's own contribution is to derive the matrix from student response data instead of writing it by hand. It reports only "preliminary results".
+- Use: the source for decision 0004's explicit observation-to-skill mapping. Note the difference: in SkillLayer an expert writes the mapping; Barnes mines it from data.
+
+## 15. Birenbaum, Kelly & Tatsuoka (1993) — Bibliographic details verified; content not read
+
+Birenbaum, M., Kelly, A. E., & Tatsuoka, K. K. (1993). Diagnosing knowledge states in algebra using the rule-space model. *Journal for Research in Mathematics Education*, 24(5), 442–459. https://doi.org/10.5951/jresematheduc.24.5.0442
+
+- Details checked against Crossref on 2026-12-03. Crossref also lists the JSTOR DOI 10.2307/749153 for the same article.
+- Barnes (2005) gives this paper as the source of the q-matrix. I have not read it. [UNVERIFIED: what it says about the q-matrix.] Cite it only for the origin of the term, through Barnes, until it has been read.
+
+## 16. Tatsuoka (1983) — Bibliographic details verified; content not read
+
+Tatsuoka, K. K. (1983). Rule space: An approach for dealing with misconceptions based on item response theory. *Journal of Educational Measurement*, 20(4), 345–354. https://doi.org/10.1111/j.1745-3984.1983.tb00212.x
+
+- Details checked against Crossref on 2026-12-03. Wiley and JSTOR refused automated access. [UNVERIFIED: whether this paper itself defines the Q-matrix.] It is commonly cited as the origin, but do not cite it for that until it has been read.
+
+## 17. Cen, Koedinger & Junker (2006) — Bibliographic details verified; content not read
+
+Cen, H., Koedinger, K., & Junker, B. (2006). Learning Factors Analysis – A General Method for Cognitive Model Evaluation and Improvement. In *Intelligent Tutoring Systems (ITS 2006)*, Lecture Notes in Computer Science, vol. 4053 (pp. 164–175). Springer. https://doi.org/10.1007/11774303_17
+
+- Details checked against Crossref on 2026-12-03, except the LNCS volume number (4053), which Crossref did not return. [UNVERIFIED: volume number] Check it on the Springer page. Springer refused automated access.
+- [UNVERIFIED: that it uses a Q-matrix to link knowledge-tracing-style models to skills.] It would link the Q-matrix to the knowledge-tracing family (PFA, entry 9, comes from the same group), but it has not been read.
+
+## 18. Lopez, Whalley, Robbins & Lister (2008) — Verified (open question 17)
+
+Lopez, M., Whalley, J., Robbins, P., & Lister, R. (2008). Relationships between reading, tracing and writing skills in introductory programming. In *Proceedings of the Fourth International Workshop on Computing Education Research (ICER '08)* (pp. 101–112). ACM. https://doi.org/10.1145/1404520.1404531
+
+- Details checked against Crossref; abstract read through OpenAlex, 2026-12-03.
+- What it shows (from the abstract): end-of-first-semester exam answers. Code tracing scores correlated with code writing scores, and so did "explain in plain English" scores. A path diagram from a stepwise regression "suggests the possibility of a hierarchy". At the bottom is knowledge of constructs. Above it come explaining, Parsons puzzles and tracing iterative code, with writing at the top.
+- Limits: correlational, one exam at one institution. It does not show that practising tracing improves writing.
+
+## 19. Venables, Tan & Lister (2009) — Verified (open question 17)
+
+Venables, A., Tan, G., & Lister, R. (2009). A closer look at tracing, explaining and code writing skills in the novice programmer. In *Proceedings of the Fifth International Workshop on Computing Education Research (ICER '09)* (pp. 117–128). ACM. https://doi.org/10.1145/1584322.1584336
+
+- Details checked against Crossref; abstract read through OpenAlex, 2026-12-03.
+- What it shows (from the abstract): a replication on a different exam, "broadly consistent" with Lopez et al. (2008). The link between explaining and writing was sensitive to which questions were asked. The abstract states that Lopez et al.'s tracing and explaining questions together accounted for 46% of the variance in code writing.
+
+## 20. Lister, Fidge & Teague (2009) — Verified (open question 17)
+
+Lister, R., Fidge, C., & Teague, D. (2009). Further evidence of a relationship between explaining, tracing and writing skills in introductory programming. In *Proceedings of the 14th Annual ACM SIGCSE Conference on Innovation and Technology in Computer Science Education (ITiCSE '09)* (pp. 161–165). ACM. https://doi.org/10.1145/1562877.1562930
+
+- Details checked against Crossref; abstract read through OpenAlex, 2026-12-03.
+- What it shows (from the abstract): a replication at a new university, **in Python**, using a non-parametric analysis. "Students who cannot trace code usually cannot explain code", and students who do reasonably well at writing "have also usually acquired the ability to both trace code and explain code". Of the three, this is the closest match to SkillLayer's users (Python, introductory).
+
+## 21. Xie et al. (2019) — Verified (open question 17)
+
+Xie, B., Loksa, D., Nelson, G. L., Davidson, M. J., Dong, D., Kwik, H., Tan, A. H., Hwa, L., Li, M., & Ko, A. J. (2019). A theory of instruction for introductory programming skills. *Computer Science Education*, 29(2–3), 205–253. https://doi.org/10.1080/08993408.2019.1565235
+
+- Details checked against Crossref; abstract read through OpenAlex, 2026-12-03.
+- What it says (from the abstract): it proposes four skills that novices learn incrementally, with **tracing** listed first and treated as a distinct skill. The other three are writing syntax, comprehending templates and writing code with templates. An exploratory mixed-methods study found that teaching the skills incrementally improved completion and error rates and post-test understanding.
+- Limits: exploratory study; it supports tracing as a separate, teachable skill, not a causal effect of tracing on writing.
+
+---
+
 ## Corrected BibTeX
 
 ```bibtex
@@ -235,5 +295,92 @@ Harel, D. (1987). Statecharts: A visual formalism for complex systems. *Science 
   pages   = {231--274},
   year    = {1987},
   doi     = {10.1016/0167-6423(87)90035-9}
+}
+
+@inproceedings{barnes2005qmatrix,
+  title     = {The {Q}-matrix Method: Mining Student Response Data for Knowledge},
+  author    = {Barnes, Tiffany},
+  booktitle = {{AAAI} 2005 Workshop},
+  note      = {AAAI Technical Report WS-05-02; workshop title and pages to be checked},
+  publisher = {AAAI Press},
+  year      = {2005}
+}
+
+@article{birenbaum1993diagnosing,
+  title   = {Diagnosing Knowledge States in Algebra Using the Rule-Space Model},
+  author  = {Birenbaum, Menucha and Kelly, Anthony E. and Tatsuoka, Kikumi K.},
+  journal = {Journal for Research in Mathematics Education},
+  volume  = {24},
+  number  = {5},
+  pages   = {442--459},
+  year    = {1993},
+  doi     = {10.5951/jresematheduc.24.5.0442}
+}
+
+@article{tatsuoka1983rule,
+  title   = {Rule Space: An Approach for Dealing with Misconceptions Based on Item Response Theory},
+  author  = {Tatsuoka, Kikumi K.},
+  journal = {Journal of Educational Measurement},
+  volume  = {20},
+  number  = {4},
+  pages   = {345--354},
+  year    = {1983},
+  doi     = {10.1111/j.1745-3984.1983.tb00212.x}
+}
+
+@inproceedings{cen2006lfa,
+  title     = {Learning Factors Analysis -- A General Method for Cognitive Model Evaluation and Improvement},
+  author    = {Cen, Hao and Koedinger, Kenneth R. and Junker, Brian},
+  booktitle = {Intelligent Tutoring Systems (ITS 2006)},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {4053},
+  pages     = {164--175},
+  publisher = {Springer},
+  year      = {2006},
+  doi       = {10.1007/11774303_17}
+}
+
+@inproceedings{lopez2008relationships,
+  title     = {Relationships between Reading, Tracing and Writing Skills in Introductory Programming},
+  author    = {Lopez, Mike and Whalley, Jacqueline and Robbins, Phil and Lister, Raymond},
+  booktitle = {Proceedings of the Fourth International Workshop on Computing Education Research},
+  series    = {ICER '08},
+  pages     = {101--112},
+  publisher = {ACM},
+  year      = {2008},
+  doi       = {10.1145/1404520.1404531}
+}
+
+@inproceedings{venables2009closer,
+  title     = {A Closer Look at Tracing, Explaining and Code Writing Skills in the Novice Programmer},
+  author    = {Venables, Anne and Tan, Grace and Lister, Raymond},
+  booktitle = {Proceedings of the Fifth International Workshop on Computing Education Research},
+  series    = {ICER '09},
+  pages     = {117--128},
+  publisher = {ACM},
+  year      = {2009},
+  doi       = {10.1145/1584322.1584336}
+}
+
+@inproceedings{lister2009further,
+  title     = {Further Evidence of a Relationship between Explaining, Tracing and Writing Skills in Introductory Programming},
+  author    = {Lister, Raymond and Fidge, Colin and Teague, Donna},
+  booktitle = {Proceedings of the 14th Annual ACM SIGCSE Conference on Innovation and Technology in Computer Science Education},
+  series    = {ITiCSE '09},
+  pages     = {161--165},
+  publisher = {ACM},
+  year      = {2009},
+  doi       = {10.1145/1562877.1562930}
+}
+
+@article{xie2019theory,
+  title   = {A Theory of Instruction for Introductory Programming Skills},
+  author  = {Xie, Benjamin and Loksa, Dastyni and Nelson, Greg L. and Davidson, Matthew J. and Dong, Dongsheng and Kwik, Harrison and Tan, Alex Hui and Hwa, Leanne and Li, Min and Ko, Amy J.},
+  journal = {Computer Science Education},
+  volume  = {29},
+  number  = {2--3},
+  pages   = {205--253},
+  year    = {2019},
+  doi     = {10.1080/08993408.2019.1565235}
 }
 ```

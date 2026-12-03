@@ -8,6 +8,23 @@ Each entry: date, what was done, decisions made, and what is next.
 
 ---
 
+## 2026-12-03 (later session)
+
+**Done**
+- Verified sources for open question 14 (Q-matrix: Barnes, 2005, read in
+  full; three older sources with bibliographic details only) and open
+  question 17 (tracing and writing: Lopez et al., 2008; Venables et al.,
+  2009; Lister et al., 2009; Xie et al., 2019). Added to `references.md`.
+- Closed open question 14; updated 17 with the evidence and its weakness.
+
+**Decisions**
+- None yet. Raised the definition of "skill".
+
+**Next**
+- User's decision on the definition of "skill", then "evidence".
+
+---
+
 ## 2026-12-03
 
 **Done**

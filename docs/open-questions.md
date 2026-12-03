@@ -15,12 +15,16 @@ move it into a decision record and delete it here.
 5. **Is "algorithms" a good second dimension?** Judge it against the three
    tests in decision 0004. What would count as observable evidence of
    algorithmic skill that is attributable to the developer?
-14. **Source for the Q-matrix idea** (mapping each observation to the skills
-   it counts towards). Claude to find and verify; until then [UNVERIFIED].
 17. **Why is tracing relevant to the problem?** Decision 0009 makes tracing
    the primary outcome, but the verified gap (Shen & Tamkin, 2026) is largest
-   in debugging. Find a source linking tracing to wider programming skill
-   (Claude to search and verify), or argue the link explicitly.
+   in debugging. Sources now verified (`references.md` 18–21): tracing
+   correlates with code writing in introductory exams (Lopez et al., 2008;
+   Venables et al., 2009), including in Python (Lister et al., 2009), and is
+   proposed as a distinct, first-learned skill (Xie et al., 2019). Weakness:
+   all of it is correlational or exploratory; none shows that building
+   tracing skill improves writing or debugging. Your call: is this enough to
+   justify tracing as the primary outcome, or does the dissertation need to
+   argue the link explicitly and state the gap as a limitation?
 
 ## The syntax skill
 

@@ -68,10 +68,21 @@ In the user's words, summarised:
   "governance" (SkillLayer regulates AI assistance).
 - Started `docs/progress-log.md`, one entry per session.
 
+## Sources (third session, 2026-12-03)
+
+- Open question 14 closed: the Q-matrix is sourced to Barnes (2005), read
+  in full (`references.md` 14). Tatsuoka (1983), Birenbaum et al. (1993)
+  and Cen et al. (2006) have verified bibliographic details but have not
+  been read; what they say is marked [UNVERIFIED].
+- Open question 17: four verified sources (`references.md` 18–21) link
+  tracing to code writing, all correlational or exploratory. Still the
+  user's call whether that is enough.
+
 ## Next
 
-Define "skill" and "evidence" precisely (`foundations.md` §5). Then the skill
-model questions (open questions 7–9).
+Waiting on the user: definition of "skill" (`foundations.md` §5), raised
+2026-12-03 with options and a recommendation. Then "evidence", then the
+skill model questions (open questions 7–9).
 
 Waiting on the user: raise open question 18 (does 0002, no ethics approval,
 still hold?) with the supervisor at the next meeting. Foundations work
