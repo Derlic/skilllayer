@@ -43,6 +43,10 @@ move it into a decision record and delete it here.
    evidence than success on a delayed task. A checkpoint answered straight
    after AI help may show the help, not the skill. Raise when defining
    "evidence".
+8b. **What else must "unaided" exclude?** If a learner can run the code in an
+   interpreter, predicting its output is no longer tracing. Decide which aids
+   (running code, a debugger, documentation) are allowed when tracing is
+   measured. Raise when defining "evidence".
 9. **How is the score updated?** BKT, PFA, something simpler? Choose after 7
    and 8, not before.
 10. **Should syntax be split into sub-skills** (indentation, delimiters,
