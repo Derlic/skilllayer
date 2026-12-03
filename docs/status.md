@@ -79,6 +79,7 @@ carries on meanwhile.
 
 ## Side issue
 
-`/voice` did not work: Terminal had no microphone permission. Fix:
+`/voice` did not work, and failed again on 2026-12-03 (second session):
+Terminal had no microphone permission. Fix:
 `tccutil reset Microphone com.apple.Terminal`, restart Terminal, hold space
 in Claude Code, allow the prompt.
