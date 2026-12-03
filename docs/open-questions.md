@@ -75,6 +75,13 @@ move it into a decision record and delete it here.
 
 ## Practical
 
+21. **Development workflow for the real code.** The user wants a sustainable
+    way of working that avoids technical debt and keeps them aware of why
+    and how everything is implemented. Settle before any real code is
+    written: structure, testing, review, how changes are explained. The user
+    mentioned "P-stack" and the "software factory" idea; Claude does not
+    recognise "P-stack" and needs a pointer from the user.
+
 12. **Dissertation format.** LaTeX or Word? Does UCL or your department give a
     template and a word limit? (`FYProjectGuidelines.pdf` and
     `project_report.tex` sit next to the repo and may already answer this.)
