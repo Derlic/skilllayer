@@ -52,13 +52,13 @@ In the user's words, summarised:
   chosen), syntax is secondary.
 - **Decision 0009** accepted: primary outcome is code reading and tracing;
   debugging is a future dimension.
+- **Decision 0010** accepted: the claim (see `foundations.md` §2); task
+  completion is reported, not claimed.
 - Started `docs/progress-log.md`, one entry per session.
 
 ## Next
 
-Agree the final wording of the claim (open question 2; draft in
-`foundations.md` §2). Then the user group (3), which 0006 points towards
-learners.
+The user group (open question 3), which 0006 points towards learners.
 
 ## Side issue
 

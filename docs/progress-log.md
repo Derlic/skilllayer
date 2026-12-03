@@ -32,7 +32,7 @@ Each entry: date, what was done, decisions made, and what is next.
   secondary.
 - 0009: primary outcome is code reading and tracing; debugging is future
   work.
+- 0010: the claim; task completion reported, not claimed.
 
 **Next**
-- Agree the final wording of the claim (open question 2), then the user
-  group (3).
+- The user group (open question 3).

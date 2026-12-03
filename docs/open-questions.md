@@ -5,8 +5,6 @@ move it into a decision record and delete it here.
 
 ## Foundations
 
-2. **What is the dissertation's claim?** One sentence the evaluation could show
-   to be true or false.
 3. **Who is the user?** Students, junior developers, anyone? This decides the
    tasks, the baseline and who you recruit. Current leaning: students for the
    first version, with the aim of being usable by working developers later.

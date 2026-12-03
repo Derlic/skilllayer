@@ -18,18 +18,13 @@ unshown.*
 
 ## 2. Claim
 
-Settled so far (decision 0007): the claim compares SkillLayer with a fixed,
-non-adaptive restriction and with unrestricted AI. It can claim "better than",
-not "necessary". The primary outcome is code reading and tracing (decisions
-0008, 0009); syntax is a secondary outcome.
+> Learners whose AI assistance is adjusted to evidence of their skill by
+> SkillLayer form more code reading and tracing skill than learners given
+> either a fixed restriction on AI assistance or unrestricted AI assistance.
 
-Working draft, not agreed: *Learners whose AI assistance is adjusted to
-evidence of their skill by SkillLayer form more code reading and tracing skill than learners
-given a fixed restriction on AI assistance or unrestricted AI assistance,
-while completing a comparable number of tasks.*
-
-*The single claim the dissertation makes, phrased so the evaluation could
-prove it wrong.*
+(Decision 0010.) Syntax is a secondary outcome (0008). Task completion is
+reported but not claimed. The evaluation can show "better than" the
+alternatives tested, not that SkillLayer is necessary (0007).
 
 ## 3. Research question
 
