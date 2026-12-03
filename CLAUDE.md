@@ -52,6 +52,8 @@ dimensions, the Dreyfus-to-macro-state mapping, and the 4 macro-states.
 
 - `docs/status.md` — where the work stands and what is waiting on me. Read
   it at the start of every session and update it before a session ends.
+- `docs/progress-log.md` — one dated entry per session, newest first. Add an
+  entry before a session ends; never rewrite past entries.
 - `docs/foundations.md` — problem, research question, scope, definitions,
   skill model, evaluation. The source the dissertation is written from.
 - `docs/decisions/` — one short file per settled decision, numbered.

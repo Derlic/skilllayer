@@ -5,9 +5,6 @@ move it into a decision record and delete it here.
 
 ## Foundations
 
-1. **What exactly is the problem?** Skill erosion, code-quality erosion, or
-   both? The Shen & Tamkin (2026) trial supports skill erosion (lower mastery,
-   biggest gap in debugging). What is the evidence for code-quality erosion?
 2. **What is the dissertation's claim?** One sentence the evaluation could show
    to be true or false.
 3. **Who is the user?** Students, junior developers, anyone? This decides the
@@ -16,7 +13,9 @@ move it into a decision record and delete it here.
    Not yet decided.
 4. **Is skill decay over time supported by evidence?** The verified sources
    cover skill *formation* (Shen & Tamkin, 2026), not decay of existing skill.
-   Either find a source or present decay as a hypothesis.
+   Either find a source or present decay as a hypothesis. Decision 0005 makes
+   this sharper: "skill erosion" must be defined as failure to form, decay,
+   or both.
 
 ## Skill dimensions
 

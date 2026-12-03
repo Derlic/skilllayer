@@ -1,0 +1,32 @@
+# Progress log
+
+One entry per working session, newest first, added at the end of the session.
+It is a record of what moved, kept so progress can be seen over weeks and
+months. Do not rewrite past entries; correct them in a later entry.
+
+Each entry: date, what was done, decisions made, and what is next.
+
+---
+
+## 2026-12-03
+
+**Done**
+- Added `CLAUDE.md` and the foundations doc skeleton (`docs/`).
+- Removed the legacy prototype from the tree; kept under tag
+  `legacy-prototype` and summarised in `docs/legacy.md`.
+- Added `docs/status.md` and the one-topic-at-a-time working rule.
+- Started this progress log.
+
+**Decisions**
+- 0001: start skill modelling with syntax only.
+- 0002: no ethics approval.
+- 0003: remove the legacy prototype.
+- 0004: skill-agnostic core (observation → estimate → policy), piloted on
+  syntax; explicit observation-to-skill mapping; three tests for new
+  dimensions.
+- 0005: the problem is skill erosion; code quality is a consequence, not a
+  claim.
+
+**Next**
+- Define "skill erosion": failure to form, decay of existing skill, or both.
+- Then the claim (open question 2) and the user group (open question 3).

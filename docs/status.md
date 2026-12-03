@@ -42,11 +42,15 @@ In the user's words, summarised:
   policy), piloted on syntax, tested against one non-syntax skill before the
   data structure is fixed; explicit observation-to-skill mapping instead of
   non-overlapping skills; three tests for adding a dimension.
+- **Decision 0005** accepted: the problem is skill erosion; code quality is
+  discussed as a possible consequence, not claimed or measured.
+- Started `docs/progress-log.md`, one entry per session.
 
 ## Next
 
-The foundations questions, one at a time: the problem (open question 1), then
-the claim (2), then the user group (3).
+Define "skill erosion": failure to form skill while learning with AI, decay
+of skill already held, or both (ties to open question 4). Then the claim (2),
+then the user group (3).
 
 ## Side issue
 

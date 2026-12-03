@@ -6,6 +6,10 @@ prompts and are removed when the section is written.
 
 ## 1. Problem
 
+Settled so far (decision 0005): the problem is skill erosion through reliance
+on AI coding assistance. Code-quality erosion is discussed as a possible
+consequence only.
+
 *What goes wrong when developers use AI coding assistants, for whom, and what
 is the evidence? Separate what is shown by studies from what is plausible but
 unshown.*
