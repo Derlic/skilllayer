@@ -56,7 +56,13 @@ task types.*
 - Terms (decision 0016): "skill" only, never "competence"; no "governance" —
   SkillLayer *regulates AI assistance* for an individual learner.
 
-*Still to define precisely: skill, evidence.*
+- **Skill:** a hidden (latent) state of the learner, never observed directly
+  and inferred from performance on several tasks (decision 0017, following
+  Koedinger et al., 2012). An assumption, not something the study tests.
+  Still open: whether skill means unaided ability, and how finely skills are
+  split (open question 10).
+
+*Still to define precisely: evidence.*
 
 ## 6. Skill model (starting with syntax)
 
@@ -89,6 +95,13 @@ participants, and what result would count against the claim.*
 prior work.*
 
 ## 9. Risks and limitations
+
+Settled so far:
+- Skill is assumed to be a single hidden state that both the in-tool
+  checkpoints and the tracing test reflect (decision 0017). The study does
+  not test this; a "no" to the SQ may come from this assumption failing.
+- In-tool checkpoints may show momentary performance after AI help rather
+  than skill (open question 8a).
 
 *What could make the results invalid or uninteresting, and how each is
 mitigated.*

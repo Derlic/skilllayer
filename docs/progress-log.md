@@ -17,11 +17,17 @@ Each entry: date, what was done, decisions made, and what is next.
   2009; Lister et al., 2009; Xie et al., 2019). Added to `references.md`.
 - Closed open question 14; updated 17 with the evidence and its weakness.
 
+- Read KLI (Koedinger et al., 2012) in full; added to `references.md`.
+  Corbett & Anderson (1994) could not be fetched.
+- First framing of the "skill" question (definition vs granularity) was
+  premature; split into smaller questions at the user's request.
+
 **Decisions**
-- None yet. Raised the definition of "skill".
+- 0017: skill is a hidden state inferred from performance; an explicit
+  assumption, limits recorded.
 
 **Next**
-- User's decision on the definition of "skill", then "evidence".
+- Is skill unaided ability? Then "evidence" (incl. open question 8a).
 
 ---
 

@@ -80,9 +80,13 @@ In the user's words, summarised:
 
 ## Next
 
-Waiting on the user: definition of "skill" (`foundations.md` §5), raised
-2026-12-03 with options and a recommendation. Then "evidence", then the
-skill model questions (open questions 7–9).
+- **Decision 0017** accepted: skill is a hidden state inferred from
+  performance (KLI), adopted as an explicit assumption with its limits
+  recorded.
+
+Next definitions question: is skill *unaided* ability? Then "evidence"
+(including open question 8a), then the skill model (open questions 7–9).
+Corbett & Anderson (1994) still to be read (lab copy timed out).
 
 Waiting on the user: raise open question 18 (does 0002, no ethics approval,
 still hold?) with the supervisor at the next meeting. Foundations work
