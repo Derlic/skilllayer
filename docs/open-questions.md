@@ -49,6 +49,15 @@ move it into a decision record and delete it here.
    completion (AI output with tokens removed). Each needs a source or a clear
    argument for why it builds or preserves skill. Decide after 7 and 8.
 
+## Evaluation
+
+15. **What is the fixed-restriction condition?** Its form (for example a
+    static instruction file) and its level. It must be a fair, realistic
+    alternative, or the comparison proves nothing (decision 0007).
+16. **What if recruitment falls short of three conditions?** Decide in
+    advance which condition is dropped, so the choice is not made after
+    seeing the data. Needs a rough participant estimate first.
+
 ## Practical
 
 12. **Dissertation format.** LaTeX or Word? Does UCL or your department give a

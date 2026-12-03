@@ -27,6 +27,7 @@ Each entry: date, what was done, decisions made, and what is next.
 - 0005: the problem is skill erosion; code quality is a consequence, not a
   claim.
 - 0006: "skill erosion" means failure to form skill; decay is future work.
+- 0007: three conditions (SkillLayer, fixed restriction, unrestricted AI).
 
 **Next**
-- The claim (open question 2), then the user group (open question 3).
+- Word the claim (open question 2), then the user group (open question 3).

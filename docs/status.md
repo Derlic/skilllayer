@@ -46,12 +46,14 @@ In the user's words, summarised:
   discussed as a possible consequence, not claimed or measured.
 - **Decision 0006** accepted: "skill erosion" means failure to form skill;
   decay of existing skill is a hypothesis for future work.
+- **Decision 0007** accepted: three conditions (SkillLayer, fixed
+  restriction, unrestricted AI).
 - Started `docs/progress-log.md`, one entry per session.
 
 ## Next
 
-The claim (open question 2), then the user group (3), which 0006 points
-towards learners.
+Word the claim itself (open question 2), now that the comparison is fixed.
+Then the user group (3), which 0006 points towards learners.
 
 ## Side issue
 

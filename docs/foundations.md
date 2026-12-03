@@ -18,6 +18,10 @@ unshown.*
 
 ## 2. Claim
 
+Settled so far (decision 0007): the claim compares SkillLayer with a fixed,
+non-adaptive restriction and with unrestricted AI. It can claim "better than",
+not "necessary".
+
 *The single claim the dissertation makes, phrased so the evaluation could
 prove it wrong.*
 
