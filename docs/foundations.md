@@ -1,0 +1,51 @@
+# SkillLayer: foundations
+
+Working foundation of the dissertation. Each section is empty on purpose: it is
+filled in only once we have agreed on its content. Questions in italics are
+prompts and are removed when the section is written.
+
+## 1. Problem
+
+*What goes wrong when developers use AI coding assistants, for whom, and what
+is the evidence? Separate what is shown by studies from what is plausible but
+unshown.*
+
+## 2. Claim
+
+*The single claim the dissertation makes, phrased so the evaluation could
+prove it wrong.*
+
+## 3. Research question
+
+*Derived from the claim. Include sub-questions only if each is answered
+separately in the evaluation.*
+
+## 4. Scope and non-goals
+
+*What SkillLayer does and deliberately does not do. Language, IDE, user group,
+task types.*
+
+## 5. Definitions
+
+*Precise meanings for the terms the dissertation relies on: skill, competence,
+evidence, assistance level, governance.*
+
+## 6. Skill model (starting with syntax)
+
+*What syntax competence is, what observable evidence counts toward it, how the
+estimate is updated, and how it decides the assistance permitted.*
+
+## 7. Evaluation
+
+*How we would know the claim is true. Conditions compared, measures, tasks,
+participants, and what result would count against the claim.*
+
+## 8. Related work
+
+*Built from `docs/references.md` only. How SkillLayer differs from the closest
+prior work.*
+
+## 9. Risks and limitations
+
+*What could make the results invalid or uninteresting, and how each is
+mitigated.*
