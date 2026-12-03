@@ -49,6 +49,10 @@ task types.*
 
 ## 5. Definitions
 
+- **Assistance level:** a point on an ordered scale of how much of the work
+  the AI does, from explaining concepts to writing the full solution
+  (decision 0014). Number of levels and boundaries not yet fixed.
+
 *Precise meanings for the terms the dissertation relies on: skill, competence,
 evidence, assistance level, governance.*
 

@@ -60,12 +60,14 @@ In the user's words, summarised:
   whether the in-tool estimate agrees with an independent tracing test.
 - **Decision 0013** accepted: all conditions answer the same in-tool tracing
   checkpoints; only SkillLayer adapts to them.
+- **Decision 0014** accepted: "assistance level" means how much of the work
+  the AI does, on an ordered scale.
 - Started `docs/progress-log.md`, one entry per session.
 
 ## Next
 
-Definitions (`foundations.md` §5), starting with "assistance level": what
-SkillLayer actually varies.
+How the assistance level is enforced and checked (open question 19), then
+the remaining definitions (§5).
 
 Waiting on the user: raise open question 18 (does 0002, no ethics approval,
 still hold?) with the supervisor at the next meeting. Foundations work

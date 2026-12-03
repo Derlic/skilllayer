@@ -39,8 +39,11 @@ Each entry: date, what was done, decisions made, and what is next.
   with an independent test.
 - 0013: same in-tool tracing checkpoints in all conditions; only SkillLayer
   adapts to them.
+- 0014: "assistance level" means how much of the work the AI does, on an
+  ordered scale.
 
 **Next**
-- Definitions, starting with "assistance level".
+- How the assistance level is enforced and checked, then the remaining
+  definitions.
 - At the next supervisor meeting: does decision 0002 (no ethics approval)
   still hold (open question 18)?
