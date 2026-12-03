@@ -28,6 +28,10 @@ dimensions, the Dreyfus-to-macro-state mapping, and the 4 macro-states.
   the options, the trade-offs and your recommendation, then wait. Do not build
   a choice into code or docs until I have agreed. Record each agreed choice as a
   decision record in `docs/decisions/`.
+- **One thing at a time.** Each reply deals with one topic and asks for at
+  most one decision. Give the most important objection first, not all of them
+  at once. Park other concerns in `docs/open-questions.md` and say in one line
+  that you have parked them. Keep replies short; detail goes in the docs.
 - **Be critical, including of my ideas.** Point out weak reasoning, unsupported
   claims, circular arguments, scope creep and things that will not survive a
   viva. Agreement is not the goal; a defensible dissertation is.
@@ -46,6 +50,8 @@ dimensions, the Dreyfus-to-macro-state mapping, and the 4 macro-states.
 
 ## Repository map
 
+- `docs/status.md` — where the work stands and what is waiting on me. Read
+  it at the start of every session and update it before a session ends.
 - `docs/foundations.md` — problem, research question, scope, definitions,
   skill model, evaluation. The source the dissertation is written from.
 - `docs/decisions/` — one short file per settled decision, numbered.

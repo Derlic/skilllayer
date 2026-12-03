@@ -11,32 +11,42 @@ move it into a decision record and delete it here.
 2. **What is the dissertation's claim?** One sentence the evaluation could show
    to be true or false.
 3. **Who is the user?** Students, junior developers, anyone? This decides the
-   tasks, the baseline and who you recruit.
+   tasks, the baseline and who you recruit. Current leaning: students for the
+   first version, with the aim of being usable by working developers later.
+   Not yet decided.
+4. **Is skill decay over time supported by evidence?** The verified sources
+   cover skill *formation* (Shen & Tamkin, 2026), not decay of existing skill.
+   Either find a source or present decay as a hypothesis.
+
+## Skill dimensions
+
+5. **Is "algorithms" a good second dimension?** What would count as
+   observable evidence of algorithmic skill, and is it separable from syntax
+   in practice?
 
 ## The syntax skill
 
-4. **Is syntax the right first skill?** For: it is the most directly
+6. **Is syntax the right first skill?** For: it is the most directly
    observable (compiler and parser errors, edits). Against: the motivating
    evidence points at debugging and conceptual understanding, and syntax is
    arguably where AI help does the least harm. A viva examiner may ask why you
    protect the skill that matters least.
-5. **What does "syntax competence" mean?** Knowing the rules of one language?
+7. **What does "syntax competence" mean?** Knowing the rules of one language?
    Writing code that parses first time? Reading syntax correctly?
-6. **What counts as evidence?** If the AI writes the code, what observable
+8. **What counts as evidence?** If the AI writes the code, what observable
    behaviour still tells you about the developer's syntax skill?
-7. **How is the score updated?** BKT, PFA, something simpler? Choose after 5
-   and 6, not before.
-
-8. **Should syntax be split into sub-skills** (indentation, delimiters,
+9. **How is the score updated?** BKT, PFA, something simpler? Choose after 7
+   and 8, not before.
+10. **Should syntax be split into sub-skills** (indentation, delimiters,
    keywords), each estimated separately? Tried in the legacy prototype (see
    `docs/legacy.md`); the split itself was never justified.
-9. **Are the legacy intervention ideas worth keeping?** The skeleton-first gate
+11. **Are the legacy intervention ideas worth keeping?** The skeleton-first gate
    (developer writes the structure before AI fills the body) and cloze
    completion (AI output with tokens removed). Each needs a source or a clear
-   argument for why it builds or preserves skill. Decide after 5 and 6.
+   argument for why it builds or preserves skill. Decide after 7 and 8.
 
 ## Practical
 
-10. **Dissertation format.** LaTeX or Word? Does UCL or your department give a
+12. **Dissertation format.** LaTeX or Word? Does UCL or your department give a
     template and a word limit? (`FYProjectGuidelines.pdf` and
     `project_report.tex` sit next to the repo and may already answer this.)
