@@ -75,6 +75,8 @@ Settled so far:
   evidence (0011, 0012).
 - All conditions answer the same in-tool tracing checkpoints; only SkillLayer
   uses them to adjust assistance (0013).
+- Assistance levels enforced by prompt plus output filter; a sample of
+  replies audited afterwards and the violation rate reported (0015).
 
 *How we would know the claim is true. Conditions compared, measures, tasks,
 participants, and what result would count against the claim.*

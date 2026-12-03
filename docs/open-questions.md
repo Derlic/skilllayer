@@ -56,9 +56,6 @@ move it into a decision record and delete it here.
     with the supervisor as "minimal-risk user testing". The study is now a
     three-condition controlled experiment with students, pre/post tests, and
     one condition expected to learn less. Your call, with the supervisor.
-19. **How is the assistance level enforced and checked?** An AI told to give
-    "hints only" can still write code. Prompting alone, an output filter, or
-    both; and how adherence is audited (decision 0014).
 20. **How many assistance levels, with what boundaries?** A design choice
     that must be justified (decision 0014).
 

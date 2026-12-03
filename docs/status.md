@@ -62,12 +62,14 @@ In the user's words, summarised:
   checkpoints; only SkillLayer adapts to them.
 - **Decision 0014** accepted: "assistance level" means how much of the work
   the AI does, on an ordered scale.
+- **Decision 0015** accepted: levels enforced by prompt plus output filter;
+  replies audited and violation rate reported.
 - Started `docs/progress-log.md`, one entry per session.
 
 ## Next
 
-How the assistance level is enforced and checked (open question 19), then
-the remaining definitions (§5).
+The remaining definitions (`foundations.md` §5): which core terms the
+dissertation uses, and what each means.
 
 Waiting on the user: raise open question 18 (does 0002, no ethics approval,
 still hold?) with the supervisor at the next meeting. Foundations work
