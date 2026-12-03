@@ -50,12 +50,14 @@ In the user's words, summarised:
   restriction, unrestricted AI).
 - **Decision 0008** accepted: primary outcome is a non-syntax skill (to be
   chosen), syntax is secondary.
+- **Decision 0009** accepted: primary outcome is code reading and tracing;
+  debugging is a future dimension.
 - Started `docs/progress-log.md`, one entry per session.
 
 ## Next
 
-Choose the primary-outcome skill (open question 13); it blocks the final
-wording of the claim (2). Then the user group (3), which 0006 points towards
+Agree the final wording of the claim (open question 2; draft in
+`foundations.md` §2). Then the user group (3), which 0006 points towards
 learners.
 
 ## Side issue

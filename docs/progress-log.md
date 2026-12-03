@@ -30,7 +30,9 @@ Each entry: date, what was done, decisions made, and what is next.
 - 0007: three conditions (SkillLayer, fixed restriction, unrestricted AI).
 - 0008: primary outcome is a non-syntax skill (to be chosen); syntax is
   secondary.
+- 0009: primary outcome is code reading and tracing; debugging is future
+  work.
 
 **Next**
-- Choose the primary-outcome skill (open question 13), then word the claim
-  (2), then the user group (3).
+- Agree the final wording of the claim (open question 2), then the user
+  group (3).
