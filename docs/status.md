@@ -88,8 +88,16 @@ In the user's words, summarised:
   measures answered without AI; task completion reported as aided
   performance; three review triggers recorded.
 
-Next definitions question: "evidence" (including open questions 8a and 8b),
-then the skill model (open questions 7–9).
+- **Decision 0019** accepted: evidence of tracing skill is a recorded
+  checkpoint answer (item, outcome, mapping, conditions).
+
+Next:
+- Tonight: a clickable mock for the supervisor meeting on 2026-12-04
+  (option C): settled parts shown as settled, everything else labelled
+  "illustrative, not decided". User to veto placeholders before building.
+- Then the remaining open questions, ending with the data structure and maths
+  for storing and updating skill (open question 9), which the user wants to
+  decide.
 Corbett & Anderson (1994) still to be read (lab copy timed out).
 
 Waiting on the user: raise open question 18 (does 0002, no ethics approval,

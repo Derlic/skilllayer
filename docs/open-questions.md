@@ -36,19 +36,20 @@ move it into a decision record and delete it here.
    syntax is a pilot for a skill-agnostic core, not the end goal.
 7. **What does "syntax skill" mean?** Knowing the rules of one language?
    Writing code that parses first time? Reading syntax correctly?
-8. **What counts as evidence?** If the AI writes the code, what observable
-   behaviour still tells you about the developer's syntax skill?
-8a. **Are in-tool checkpoints evidence of skill or of momentary performance?**
-   KLI (Koedinger et al., 2012) says success right after instruction is weaker
-   evidence than success on a delayed task. A checkpoint answered straight
-   after AI help may show the help, not the skill. Raise when defining
-   "evidence".
-8b. **What else must "unaided" exclude?** If a learner can run the code in an
-   interpreter, predicting its output is no longer tracing. Decide which aids
-   (running code, a debugger, documentation) are allowed when tracing is
-   measured. Raise when defining "evidence".
-9. **How is the score updated?** BKT, PFA, something simpler? Choose after 7
-   and 8, not before.
+8. **What counts as evidence of syntax skill?** (Tracing evidence is settled
+   by decision 0019.) If the AI writes the code, what observable behaviour
+   still tells you about the learner's syntax skill? Signals from normal work
+   were excluded for tracing; they may still be considered here.
+8a. **Should evidence be weighted by time since AI help?** Decision 0019
+   records the time; KLI (Koedinger et al., 2012) says success right after
+   instruction is weaker evidence than success on a delayed task. Decide with
+   question 9.
+8b. **May documentation be used during checkpoints?** AI and running the code
+   are excluded (decision 0019); documentation is not yet decided.
+9. **How is the estimate stored and updated?** The data structure and the
+   maths (BKT, PFA, something simpler). The user wants to settle this once
+   the remaining definition questions are answered; choose after 7, 8 and 8a,
+   not before.
 10. **Should syntax be split into sub-skills** (indentation, delimiters,
    keywords), each estimated separately? Tried in the legacy prototype (see
    `docs/legacy.md`); the split itself was never justified.

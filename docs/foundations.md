@@ -66,7 +66,10 @@ task types.*
   assistance level they were given, shown by task completion. Reported
   separately from skill and descriptive only (decision 0018).
 
-*Still to define precisely: evidence.*
+- **Evidence (of tracing skill):** a recorded answer to an explicit tracing
+  checkpoint, with four parts: item, outcome, the skill(s) it maps to, and
+  the conditions (no AI, no running the code; time since last AI help
+  recorded). Signals from normal work do not count (decision 0019).
 
 ## 6. Skill model (starting with syntax)
 

@@ -29,8 +29,14 @@ Each entry: date, what was done, decisions made, and what is next.
   all conditions; task completion reported as aided performance; review
   triggers recorded.
 
+- 0019: evidence of tracing skill is a recorded checkpoint answer (item,
+  outcome, mapping, conditions); no AI, no running code.
+- Demo for the supervisor: a clickable mock with placeholders labelled
+  (option C), not a working prototype.
+
 **Next**
-- Define "evidence" (incl. open questions 8a and 8b).
+- Build the mock for the 2026-12-04 meeting; raise open question 18 there.
+- Remaining open questions, then the data structure and maths (question 9).
 
 ---
 
