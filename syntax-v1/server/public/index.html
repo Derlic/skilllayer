@@ -1,0 +1,743 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SkillLayer Syntax Governance</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #0c1118;
+      color: #e7edf5;
+      font-synthesis: none;
+      --panel: #131b25;
+      --panel-raised: #182330;
+      --line: #273545;
+      --muted: #9aabba;
+      --blue: #79b8ff;
+      --green: #64d6a0;
+      --yellow: #f2c66d;
+      --red: #ff8585;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-width: 320px; }
+    button, select, textarea { font: inherit; }
+    button, select {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 9px 12px;
+      color: inherit;
+      background: var(--panel-raised);
+    }
+    button { cursor: pointer; }
+    button:hover { border-color: var(--blue); }
+    button:focus-visible, select:focus-visible, textarea:focus-visible {
+      outline: 2px solid var(--blue);
+      outline-offset: 2px;
+    }
+    header {
+      padding: 26px max(24px, calc((100vw - 1440px) / 2));
+      border-bottom: 1px solid var(--line);
+      background: #101721;
+    }
+    .eyebrow { color: var(--blue); text-transform: uppercase; letter-spacing: .12em; font-size: 11px; font-weight: 700; }
+    h1 { margin: 7px 0; font-size: clamp(24px, 3vw, 36px); letter-spacing: -.03em; }
+    header p { margin: 0; color: var(--muted); max-width: 780px; line-height: 1.55; }
+    main { width: 100%; max-width: 1440px; margin: auto; padding: 22px 24px 60px; }
+    .top-controls { display: flex; justify-content: space-between; gap: 12px; align-items: center; margin-bottom: 18px; flex-wrap: wrap; }
+    .profile-control { display: flex; gap: 10px; align-items: center; color: var(--muted); }
+    .grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(320px, .9fr); gap: 16px; align-items: start; }
+    .grid > *, .stack, .panel { min-width: 0; }
+    .stack { display: grid; gap: 16px; }
+    .panel { width: 100%; border: 1px solid var(--line); background: var(--panel); border-radius: 12px; padding: 18px; }
+    .panel h2 { margin: 0 0 14px; font-size: 16px; }
+    .panel-intro { color: var(--muted); font-size: 13px; line-height: 1.5; margin: -7px 0 14px; }
+    label { display: block; font-size: 12px; color: var(--muted); margin: 12px 0 6px; }
+    textarea {
+      display: block; max-width: 100%; width: 100%; min-width: 0; min-height: 92px; resize: vertical; border: 1px solid var(--line);
+      border-radius: 8px; background: #0c131b; color: #e7edf5; padding: 11px;
+      font: 12px/1.55 ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    #currentCode, #aiDraft { min-height: 140px; }
+    .scenario-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; align-items: end; margin-top: 12px; }
+    .scenario-row label { margin: 0 0 6px; }
+    .scenario-picker { min-width: 0; }
+    .scenario-picker select { display: block; width: 100%; min-width: 0; }
+    .primary { color: #07131d; background: var(--blue); border-color: var(--blue); font-weight: 750; }
+    .secondary { color: var(--muted); }
+    .score-header { display: flex; justify-content: space-between; gap: 8px; align-items: center; }
+    .score-big { font-size: 34px; font-weight: 750; letter-spacing: -.04em; }
+    .pill { border: 1px solid var(--line); border-radius: 999px; padding: 5px 10px; font-size: 11px; color: var(--muted); }
+    .pill.mastered, .success { color: var(--green); }
+    .pill.developing, .warning { color: var(--yellow); }
+    .pill.novice, .error { color: var(--red); }
+    .score-sub { color: var(--muted); font-size: 12px; margin: 3px 0 14px; }
+    .bucket { margin: 14px 0; }
+    .bucket-head { display: flex; justify-content: space-between; margin-bottom: 6px; font-size: 12px; }
+    .bucket-head span:last-child { color: var(--muted); }
+    .bar { height: 8px; background: #0a1118; border: 1px solid var(--line); border-radius: 99px; overflow: hidden; }
+    .bar > i { display: block; height: 100%; background: linear-gradient(90deg, #5197dd, #7ec6ff); border-radius: inherit; transition: width .25s ease; }
+    .weights { color: var(--muted); font-size: 11px; margin-top: 4px; }
+    .formula { background: #0d141d; padding: 11px; border-radius: 8px; color: #c6d4e2; font: 12px/1.65 ui-monospace, monospace; overflow-wrap: anywhere; }
+    .thresholds { width: 100%; border-collapse: collapse; font-size: 12px; }
+    .thresholds td, .thresholds th { border-bottom: 1px solid var(--line); text-align: left; padding: 8px 5px; }
+    .thresholds th { color: var(--muted); font-weight: 550; }
+    .result { margin-bottom: 14px; border-radius: 9px; padding: 13px; background: #0d141d; border-left: 3px solid var(--blue); }
+    .result strong { display: block; margin-bottom: 4px; font-size: 14px; }
+    .result p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.5; }
+    .path { list-style: none; padding: 0; margin: 12px 0 0; }
+    .path li { position: relative; padding: 0 0 12px 25px; color: #c5d0dc; font-size: 12px; }
+    .path li::before { content: ""; position: absolute; left: 3px; top: 2px; width: 10px; height: 10px; border-radius: 50%; background: #607181; }
+    .path li.passed::before { background: var(--green); }
+    .path li.stopped::before { background: var(--yellow); }
+    .path li.skipped { color: #748493; }
+    .path li:not(:last-child)::after { content: ""; position: absolute; left: 7px; top: 13px; height: calc(100% - 13px); border-left: 1px solid var(--line); }
+    pre { white-space: pre-wrap; overflow-wrap: anywhere; margin: 8px 0 0; border-radius: 7px; padding: 10px; background: #090f15; color: #c7d7e8; font: 12px/1.5 ui-monospace, monospace; }
+    .details { color: var(--muted); font-size: 12px; }
+    .decision-list { display: grid; gap: 9px; max-height: 460px; overflow: auto; }
+    .decision { border: 1px solid var(--line); border-radius: 9px; padding: 11px; }
+    .decision summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; }
+    .decision summary::-webkit-details-marker { display: none; }
+    .decision-title { font-size: 12px; font-weight: 700; }
+    .decision-meta { display: block; color: var(--muted); font-size: 11px; margin-top: 4px; }
+    .decision-body { border-top: 1px solid var(--line); margin-top: 10px; padding-top: 9px; }
+    .decision-body p { margin: 5px 0; font-size: 12px; color: #c4d0dc; }
+    .empty { color: var(--muted); font-size: 12px; padding: 14px 0; }
+    .chart { width: 100%; height: 180px; display: block; }
+    .chart text { fill: var(--muted); font: 10px system-ui, sans-serif; }
+    .chart .gridline { stroke: #2a3848; stroke-width: 1; }
+    .chart .scoreline { fill: none; stroke: var(--blue); stroke-width: 2.5; }
+    .chart .dot { fill: var(--blue); stroke: var(--panel); stroke-width: 2; }
+    .flow-scroll { width: 100%; overflow: hidden; padding-bottom: 5px; }
+    .flowchart { display: block; width: 100%; height: auto; min-width: 0; }
+    .flow-heading { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .flow-heading h2 { margin: 0 0 14px; }
+    .expand-graph { flex: 0 0 auto; margin-bottom: 14px; }
+    .expanded-graph-dialog {
+      width: min(96vw, 1280px);
+      height: min(94vh, 1050px);
+      max-width: none;
+      max-height: none;
+      padding: 14px;
+      overflow: hidden;
+      color: inherit;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--panel);
+    }
+    .expanded-graph-dialog::backdrop { background: rgb(3 8 14 / 82%); }
+    .expanded-graph-content { display: flex; flex-direction: column; width: 100%; height: 100%; min-height: 0; }
+    .expanded-graph-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .expanded-graph-top h2 { margin: 0; font-size: 16px; }
+    .expanded-graph-body { flex: 1; min-height: 0; }
+    .flowchart-expanded { width: 100%; height: 100%; }
+    .flow-edge { fill: none; stroke: #344658; stroke-width: 2; marker-end: url(#arrow); }
+    .flow-edge.active { stroke: var(--green); stroke-width: 3.5; }
+    .flow-edge-label { fill: #8193a5; font: 11px system-ui, sans-serif; text-anchor: middle; }
+    .flow-edge-label.active { fill: var(--green); font-weight: 700; }
+    .flow-node rect { fill: #121b25; stroke: #405268; stroke-width: 1.5; rx: 12; }
+    .flow-node .node-title { fill: #cbd6e2; font: 600 13px system-ui, sans-serif; text-anchor: middle; }
+    .flow-node .node-type { fill: #8293a5; font: 9px system-ui, sans-serif; text-anchor: middle; letter-spacing: 1px; }
+    .flow-node.active rect { fill: #172b2a; stroke: var(--green); stroke-width: 2.5; }
+    .flow-node.active .node-title { fill: #e5fff3; }
+    .flow-node.stopped rect { fill: #33291c; stroke: var(--yellow); }
+    .flow-node.stopped .node-title { fill: #ffe6af; }
+    .flow-node.future { opacity: .48; }
+    .flow-legend { display: flex; flex-wrap: wrap; gap: 14px; color: var(--muted); font-size: 11px; margin-top: 10px; }
+    .legend-mark { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 5px; background: #405268; }
+    .legend-mark.active { background: var(--green); }
+    .legend-mark.stopped { background: var(--yellow); }
+    .inspect-path { margin-top: 9px; font-size: 11px; padding: 6px 9px; }
+    .notice { color: var(--muted); font-size: 11px; line-height: 1.5; margin-top: 12px; }
+    #status { color: var(--muted); font-size: 12px; }
+    @media (max-width: 1050px) { .grid { grid-template-columns: minmax(0, 1fr); } }
+    @media (max-width: 560px) { main { padding: 14px 12px 40px; } header { padding: 20px 14px; } .panel { padding: 14px; } .profile-control { width: 100%; } .profile-control select { flex: 1; } .scenario-row { grid-template-columns: minmax(0, 1fr); } .scenario-row button { width: 100%; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="eyebrow">SkillLayer · isolated prototype</div>
+    <h1>Syntax governance, visualized</h1>
+    <p>Explore how syntax evidence changes a learner’s profile and how that profile affects assistance. This local heuristic prototype is for understanding the policy, not production assessment.</p>
+  </header>
+  <main>
+    <div class="top-controls">
+      <div class="profile-control">
+        <label for="preset" style="margin:0">Competence profile</label>
+        <select id="preset">
+          <option value="novice">Novice · 0.20</option>
+          <option value="developing" selected>Developing · 0.55</option>
+          <option value="mastered">Mastered · 0.80</option>
+          <option value="decaying">Mastered, decaying · symbols weakened</option>
+        </select>
+        <button id="reset" class="secondary">Reset session</button>
+      </div>
+      <span id="status" role="status">Ready</span>
+    </div>
+    <p class="notice" style="margin: -8px 0 16px">Changing the profile immediately resets scores and decision history to that level. Evaluations change scores only when syntax errors are detected (−0.15 per affected bucket) or valid practice passes (+0.10 per bucket). A missing-skeleton gate is intentionally score-neutral.</p>
+
+    <div class="grid">
+      <div class="stack">
+        <section class="panel">
+          <h2>Run a governance decision</h2>
+          <p class="panel-intro">The editor buffer is the learner’s code. Candidate AI code is optional and is only returned if the policy permits it.</p>
+          <label for="prompt">Developer request</label>
+          <textarea id="prompt">Write a function that filters active orders and sums totals</textarea>
+          <label for="currentCode">Current Python buffer</label>
+          <textarea id="currentCode" spellcheck="false">def total(orders):
+    pass</textarea>
+          <label for="aiDraft">Candidate AI output (optional)</label>
+          <textarea id="aiDraft" spellcheck="false">def total(orders):
+    return sum(order.total for order in orders if order.active)</textarea>
+          <div class="scenario-row">
+            <div class="scenario-picker">
+              <label for="scenario">Quick example · loads editable fields</label>
+              <select id="scenario">
+                <option value="">Choose a scenario…</option>
+                <option value="missing-colon">Loop · missing colon</option>
+                <option value="indentation">If block · missing indentation</option>
+                <option value="keyword">Conditional · else if keyword</option>
+                <option value="skeleton">Function · missing loop and condition</option>
+                <option value="valid-block">Function · valid block skeleton</option>
+                <option value="comprehension">Function · comprehension skeleton</option>
+                <option value="cloze">Mastered · decaying cloze practice</option>
+              </select>
+            </div>
+            <button id="loadScenario" class="secondary">Load example</button>
+          </div>
+          <div class="button-row">
+            <button id="run" class="primary">Evaluate request</button>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>Latest decision path</h2>
+          <div id="latest"><div class="empty">Run a request to see the policy gates light up.</div></div>
+        </section>
+
+        <section class="panel">
+          <div class="flow-heading">
+            <h2>Governance decision flow graph</h2>
+            <button id="expandGraph" class="expand-graph secondary" type="button">View full screen</button>
+          </div>
+          <p class="panel-intro">The full graph shows the policy’s possible branches. Bright nodes and arrows mark the route taken by the selected decision.</p>
+          <div class="flow-scroll">
+            <svg id="flowchart" class="flowchart" viewBox="0 0 1200 1000" role="img" aria-label="Governance decision flowchart"></svg>
+          </div>
+          <div class="flow-legend">
+            <span><i class="legend-mark active"></i>Traversed gate</span>
+            <span><i class="legend-mark stopped"></i>Decision outcome</span>
+            <span><i class="legend-mark"></i>Alternative / not reached</span>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>Decision history <span id="decisionCount" class="pill">0</span></h2>
+          <p class="panel-intro">Each run shows its input, result, score movement, and any diagnostic or missing syntax requirement. History is kept in memory while this server runs (last 100 decisions).</p>
+          <div id="history" class="decision-list"><div class="empty">No decisions yet.</div></div>
+        </section>
+      </div>
+
+      <div class="stack">
+        <section class="panel">
+          <div class="score-header">
+            <div>
+              <div id="score" class="score-big">—</div>
+              <div class="score-sub">Weighted composite competence score</div>
+            </div>
+            <span id="tier" class="pill">—</span>
+          </div>
+          <div id="decay" class="score-sub">Profile state: —</div>
+          <div id="buckets"></div>
+          <div class="formula">composite = symbols × 0.50 + keywords × 0.30 + indentation × 0.20</div>
+          <p class="notice">Each bucket is a separate estimate. A syntax error applies −0.15 to each affected bucket once per evaluation; valid practice adds +0.10 to the three buckets. Scores are bounded from 0 to 1.</p>
+        </section>
+
+        <section class="panel">
+          <h2>Score over this session</h2>
+          <svg id="chart" class="chart" viewBox="0 0 520 180" role="img" aria-label="Composite competence score by decision"></svg>
+          <p class="notice">The initial profile is the baseline. Each dot is the updated score after a decision.</p>
+        </section>
+
+        <section class="panel">
+          <h2>Policy thresholds</h2>
+          <table class="thresholds">
+            <thead><tr><th>Profile / evidence</th><th>Governance outcome</th></tr></thead>
+            <tbody>
+              <tr><td>Novice + empty buffer</td><td>Essentials syntax lesson</td></tr>
+              <tr><td>Any tier + syntax errors</td><td>Block generation; fix errors first</td></tr>
+              <tr><td>Novice/developing + missing structure</td><td>Comment-only skeleton guidance</td></tr>
+              <tr><td>Novice/developing + valid structure</td><td>Permit output; reward practice</td></tr>
+              <tr><td>Mastered + decaying</td><td>Remove up to 2 remembered syntax tokens</td></tr>
+              <tr><td>Mastered + not decaying</td><td>Full autonomy</td></tr>
+            </tbody>
+          </table>
+          <div class="formula" style="margin-top:12px">
+            novice: score &lt; 0.25<br>
+            developing: 0.25 ≤ score &lt; 0.75<br>
+            mastered: score ≥ 0.75 (or sticky mastery with score ≥ 0.70)<br>
+            decaying: sticky mastery and score &lt; 0.70 or any bucket &lt; 0.70
+          </div>
+          <p class="notice">The score is a simple demo heuristic, not a validated psychometric measure. The parser is not a full Python parser.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+  <dialog id="graphDialog" class="expanded-graph-dialog" aria-labelledby="graphDialogTitle">
+    <div class="expanded-graph-content">
+      <div class="expanded-graph-top">
+        <h2 id="graphDialogTitle">Governance decision flow graph</h2>
+        <button id="closeGraph" class="secondary" type="button">Close</button>
+      </div>
+      <div class="expanded-graph-body">
+        <svg id="flowchartExpanded" class="flowchart flowchart-expanded" viewBox="0 0 1200 1000" role="img" aria-label="Expanded governance decision flowchart"></svg>
+      </div>
+    </div>
+  </dialog>
+  <script>
+    const $ = (selector) => document.querySelector(selector);
+    const descriptions = {
+      ALLOW_ESSENTIALS_LESSON: "A novice with an empty buffer (or an explicit lesson request) receives the syntax reference card.",
+      BLOCK_FIX_ERRORS: "The active buffer has deterministic syntax diagnostics. Generation is withheld until the learner fixes them.",
+      REQUIRE_SKELETON_PSEUDOCODE: "The buffer parses, but required syntax structures are missing. Only comment guidance is returned.",
+      DECAY_CLOZE_PRACTICE: "Mastery is sticky but the profile is decaying, so selected code tokens are removed for recall practice.",
+      FULL_AUTONOMY: "No gate blocks the request. The candidate output is permitted when one was supplied."
+    };
+    const actionLabels = {
+      ALLOW_ESSENTIALS_LESSON: "Essentials lesson",
+      BLOCK_FIX_ERRORS: "Blocked · fix syntax errors",
+      REQUIRE_SKELETON_PSEUDOCODE: "Skeleton required",
+      DECAY_CLOZE_PRACTICE: "Cloze practice",
+      FULL_AUTONOMY: "Full autonomy"
+    };
+    const graphNodes = [
+      { id: "start", x: 500, y: 24, w: 200, h: 48, type: "START", lines: ["New assistance request"] },
+      { id: "parse", x: 445, y: 105, w: 310, h: 58, type: "ANALYSIS", lines: ["Parse active editor buffer"] },
+      { id: "lesson_gate", x: 420, y: 195, w: 360, h: 64, type: "EARLY GATE", lines: ["Novice + empty buffer", "or explicit lesson requested?"] },
+      { id: "lesson", x: 20, y: 295, w: 260, h: 66, type: "OUTCOME", lines: ["Allow essentials lesson", "Python syntax reference"] },
+      { id: "syntax_gate", x: 445, y: 295, w: 310, h: 58, type: "GATE", lines: ["Syntax errors in buffer?"] },
+      { id: "block", x: 920, y: 385, w: 260, h: 66, type: "OUTCOME", lines: ["Block AI generation", "Fix errors first · −0.15"] },
+      { id: "tier_gate", x: 485, y: 385, w: 230, h: 58, type: "PROFILE ROUTE", lines: ["Profile tier?"] },
+      { id: "skeleton_gate", x: 250, y: 490, w: 280, h: 66, type: "TIER 1 / 2", lines: ["Required syntax skeleton", "present in parsed buffer?"] },
+      { id: "decay_gate", x: 710, y: 490, w: 300, h: 66, type: "MASTERED ROUTE", lines: ["Sticky mastery, but any", "score below 0.70?"] },
+      { id: "guidance", x: 15, y: 615, w: 245, h: 66, type: "OUTCOME", lines: ["Require skeleton", "Return comment guidance"] },
+      { id: "practice", x: 285, y: 615, w: 260, h: 66, type: "PRACTICE", lines: ["Reward valid practice", "Each bucket +0.10"] },
+      { id: "tier2_auto", x: 305, y: 745, w: 220, h: 66, type: "OUTCOME", lines: ["Permit candidate", "Tier 1 / 2 autonomy"] },
+      { id: "mastered_auto", x: 970, y: 615, w: 210, h: 66, type: "OUTCOME", lines: ["Full autonomy", "No decay detected"] },
+      { id: "candidate_gate", x: 660, y: 615, w: 280, h: 66, type: "DECAY PRACTICE", lines: ["Candidate AI code", "supplied?"] },
+      { id: "cloze", x: 530, y: 745, w: 245, h: 66, type: "OUTCOME", lines: ["Cloze practice", "Remove up to 2 tokens"] },
+      { id: "recovery", x: 830, y: 745, w: 220, h: 66, type: "PRACTICE", lines: ["Reward completed", "cloze practice"] },
+      { id: "recovered_auto", x: 830, y: 875, w: 220, h: 66, type: "OUTCOME", lines: ["Restore autonomy", "after practice"] }
+    ];
+    const graphEdges = [
+      { from: "start", to: "parse" },
+      { from: "parse", to: "lesson_gate" },
+      { from: "lesson_gate", to: "lesson", label: "yes" },
+      { from: "lesson_gate", to: "syntax_gate", label: "no" },
+      { from: "syntax_gate", to: "block", label: "errors" },
+      { from: "syntax_gate", to: "tier_gate", label: "valid" },
+      { from: "tier_gate", to: "skeleton_gate", label: "novice / developing" },
+      { from: "tier_gate", to: "decay_gate", label: "mastered" },
+      { from: "skeleton_gate", to: "guidance", label: "missing" },
+      { from: "skeleton_gate", to: "practice", label: "present" },
+      { from: "practice", to: "tier2_auto" },
+      { from: "decay_gate", to: "mastered_auto", label: "no" },
+      { from: "decay_gate", to: "candidate_gate", label: "yes" },
+      { from: "candidate_gate", to: "cloze", label: "yes" },
+      { from: "candidate_gate", to: "recovery", label: "no" },
+      { from: "recovery", to: "recovered_auto" }
+    ];
+    let selectedRecord = null;
+    let state = null;
+    let baselineScore = 0;
+
+    async function api(url, body) {
+      const response = await fetch(url, {
+        method: body ? "POST" : "GET",
+        headers: body ? { "content-type": "application/json" } : {},
+        body: body ? JSON.stringify(body) : undefined
+      });
+      const data = await response.json();
+      if (!response.ok) throw new Error(data.error || `Request failed (${response.status})`);
+      return data;
+    }
+    function renderProfile(profile) {
+      $("#score").textContent = Number(profile.compositeScore).toFixed(4);
+      $("#tier").textContent = profile.tier;
+      $("#tier").className = `pill ${profile.tier}`;
+      $("#decay").textContent = `Mastery achieved: ${profile.hasAchievedMastery ? "yes" : "no"} · Decaying: ${profile.isDecaying ? "yes" : "no"}`;
+      const labels = {
+        symbols: ["Symbols & delimiters", "50% weight"],
+        keywords: ["Reserved keywords", "30% weight"],
+        indentation: ["Indentation", "20% weight"]
+      };
+      $("#buckets").replaceChildren(...Object.entries(profile.buckets).map(([id, bucket]) => {
+        const row = document.createElement("div");
+        row.className = "bucket";
+        const head = document.createElement("div");
+        head.className = "bucket-head";
+        const name = document.createElement("span");
+        name.textContent = labels[id][0];
+        const value = document.createElement("span");
+        value.textContent = `${bucket.score.toFixed(2)} / 1.00`;
+        head.append(name, value);
+        const bar = document.createElement("div");
+        bar.className = "bar";
+        const fill = document.createElement("i");
+        fill.style.width = `${Math.max(0, Math.min(1, bucket.score)) * 100}%`;
+        bar.append(fill);
+        const weight = document.createElement("div");
+        weight.className = "weights";
+        weight.textContent = labels[id][1];
+        row.append(head, bar, weight);
+        return row;
+      }));
+    }
+    function appendText(parent, tag, text, className) {
+      const node = document.createElement(tag);
+      node.textContent = text;
+      if (className) node.className = className;
+      parent.append(node);
+      return node;
+    }
+    function renderLatest(record) {
+      selectedRecord = record;
+      const host = $("#latest");
+      host.replaceChildren();
+      const result = document.createElement("div");
+      result.className = "result";
+      result.style.borderLeftColor = record.action === "BLOCK_FIX_ERRORS" ? "var(--red)"
+        : record.action === "REQUIRE_SKELETON_PSEUDOCODE" ? "var(--yellow)" : "var(--green)";
+      appendText(result, "strong", actionLabels[record.action]);
+      appendText(result, "p", descriptions[record.action]);
+      appendText(result, "p", `Score ${record.scoreBefore.toFixed(4)} → ${record.scoreAfter.toFixed(4)} · ${record.tierBefore} → ${record.tierAfter}`);
+      const scoreChanges = ["symbols", "keywords", "indentation"].map((id) => {
+        const before = record.bucketScoresBefore[id];
+        const after = record.bucketScores[id];
+        const delta = after - before;
+        const sign = delta > 0 ? "+" : "";
+        return `${id}: ${before.toFixed(2)} → ${after.toFixed(2)} (${sign}${delta.toFixed(2)})`;
+      });
+      appendText(result, "p", `Bucket changes: ${scoreChanges.join(" · ")}`);
+      host.append(result);
+      const list = document.createElement("ol");
+      list.className = "path";
+      for (const step of record.path) {
+        const item = document.createElement("li");
+        item.className = step.state;
+        item.textContent = `${step.state === "passed" ? "Passed" : step.state === "stopped" ? "Stopped" : "Skipped"} · ${step.label}`;
+        list.append(item);
+      }
+      host.append(list);
+      renderFlowchart(record);
+      if (record.diagnostics.length) {
+        appendText(host, "h3", "Syntax diagnostics", "details");
+        for (const item of record.diagnostics) {
+          appendText(host, "p", `Line ${item.line} · ${item.bucket} · ${item.message}`, "details");
+        }
+      }
+      if (record.missingNodes.length) {
+        appendText(host, "p", `Missing syntax nodes: ${record.missingNodes.join(", ")}`, "warning");
+      }
+      if (record.permittedOutput !== undefined) {
+        appendText(host, "h3", "Permitted output", "details");
+        appendText(host, "pre", record.permittedOutput || "(empty output)");
+      }
+    }
+    function svgElement(tag, attributes = {}) {
+      const element = document.createElementNS("http://www.w3.org/2000/svg", tag);
+      for (const [key, value] of Object.entries(attributes)) element.setAttribute(key, value);
+      return element;
+    }
+    function renderFlowchart(record, selector = "#flowchart") {
+      const svg = $(selector);
+      const markerSuffix = selector === "#flowchartExpanded" ? "-expanded" : "";
+      svg.replaceChildren();
+      const defs = svgElement("defs");
+      const marker = svgElement("marker", {
+        id: `arrow${markerSuffix}`, markerWidth: "10", markerHeight: "8",
+        refX: "8", refY: "4", orient: "auto"
+      });
+      marker.append(svgElement("path", { d: "M0,0 L8,4 L0,8 z", fill: "#8293a5" }));
+      const activeMarker = svgElement("marker", {
+        id: `arrow-active${markerSuffix}`, markerWidth: "10", markerHeight: "8",
+        refX: "8", refY: "4", orient: "auto"
+      });
+      activeMarker.append(svgElement("path", { d: "M0,0 L8,4 L0,8 z", fill: "var(--green)" }));
+      defs.append(marker, activeMarker);
+      svg.append(defs);
+
+      const activeEdges = new Set(record?.path
+        .filter((step) => step.next)
+        .map((step) => `${step.id}->${step.next}`) ?? []);
+      const pathNodes = new Map((record?.path ?? []).map((step) => [step.id, step]));
+      for (const edge of graphEdges) {
+        const from = graphNodes.find((node) => node.id === edge.from);
+        const to = graphNodes.find((node) => node.id === edge.to);
+        const active = activeEdges.has(`${edge.from}->${edge.to}`);
+        const x1 = from.x + from.w / 2;
+        const y1 = from.y + from.h;
+        const x2 = to.x + to.w / 2;
+        const y2 = to.y;
+        const midY = (y1 + y2) / 2;
+        const path = svgElement("path", {
+          d: `M ${x1} ${y1} C ${x1} ${midY}, ${x2} ${midY}, ${x2} ${y2}`,
+          class: `flow-edge${active ? " active" : ""}`,
+          "marker-end": `url(#${active ? "arrow-active" : "arrow"}${markerSuffix})`
+        });
+        svg.append(path);
+        if (edge.label) {
+          const label = svgElement("text", {
+            x: (x1 + x2) / 2,
+            y: midY - 5,
+            class: `flow-edge-label${active ? " active" : ""}`
+          });
+          label.textContent = edge.label;
+          svg.append(label);
+        }
+      }
+
+      for (const node of graphNodes) {
+        const trace = pathNodes.get(node.id);
+        const group = svgElement("g", {
+          class: `flow-node${trace ? ` active ${trace.state}` : " future"}`
+        });
+        group.append(svgElement("rect", {
+          x: node.x, y: node.y, width: node.w, height: node.h, rx: "12"
+        }));
+        const type = svgElement("text", {
+          x: node.x + node.w / 2, y: node.y + 17, class: "node-type"
+        });
+        type.textContent = node.type;
+        group.append(type);
+        node.lines.forEach((line, index) => {
+          const title = svgElement("text", {
+            x: node.x + node.w / 2,
+            y: node.y + 37 + index * 16,
+            class: "node-title"
+          });
+          title.textContent = line;
+          group.append(title);
+        });
+        if (trace) {
+          const title = svgElement("title");
+          title.textContent = trace.label;
+          group.append(title);
+        }
+        svg.append(group);
+      }
+    }
+    function renderHistory(records) {
+      $("#decisionCount").textContent = String(records.length);
+      const host = $("#history");
+      host.replaceChildren();
+      if (!records.length) {
+        appendText(host, "div", "No decisions yet.", "empty");
+        return;
+      }
+      for (const record of records) {
+        const details = document.createElement("details");
+        details.className = "decision";
+        const summary = document.createElement("summary");
+        const label = document.createElement("span");
+        appendText(label, "span", `#${record.id} · ${actionLabels[record.action]}`, "decision-title");
+        appendText(label, "span", `${record.timestamp.slice(11, 19)} · score ${record.scoreBefore.toFixed(2)} → ${record.scoreAfter.toFixed(2)}`, "decision-meta");
+        summary.append(label);
+        const badge = document.createElement("span");
+        badge.className = "pill";
+        badge.textContent = record.tierAfter;
+        summary.append(badge);
+        details.append(summary);
+        const body = document.createElement("div");
+        body.className = "decision-body";
+        appendText(body, "p", `Request: ${record.prompt || "(empty)"}`);
+        appendText(body, "p", `Resulting buckets: symbols ${record.bucketScores.symbols.toFixed(2)} · keywords ${record.bucketScores.keywords.toFixed(2)} · indentation ${record.bucketScores.indentation.toFixed(2)}`);
+        appendText(body, "p", `Bucket changes: ${["symbols", "keywords", "indentation"].map((id) => {
+          const before = record.bucketScoresBefore[id];
+          const delta = record.bucketScores[id] - before;
+          return `${id} ${delta > 0 ? "+" : ""}${delta.toFixed(2)}`;
+        }).join(" · ")}`);
+        appendText(body, "p", `Decision path: ${record.path.map((step) => `${step.state}: ${step.label}`).join(" → ")}`);
+        if (record.diagnostics.length) appendText(body, "p", `Diagnostics: ${record.diagnostics.map((item) => `${item.bucket} line ${item.line}: ${item.message}`).join("; ")}`);
+        if (record.missingNodes.length) appendText(body, "p", `Missing nodes: ${record.missingNodes.join(", ")}`);
+        if (record.permittedOutput !== undefined) {
+          appendText(body, "p", "Permitted output:");
+          appendText(body, "pre", record.permittedOutput || "(empty output)");
+        }
+        const inspect = document.createElement("button");
+        inspect.type = "button";
+        inspect.className = "inspect-path";
+        inspect.textContent = "Show this decision in graph";
+        inspect.addEventListener("click", () => renderLatest(record));
+        body.append(inspect);
+        details.append(body);
+        host.append(details);
+      }
+    }
+    function renderChart(records) {
+      const svg = $("#chart");
+      svg.replaceChildren();
+      const width = 520, height = 180, left = 38, right = 12, top = 14, bottom = 28;
+      const plotHeight = height - top - bottom;
+      for (const value of [0, .25, .5, .75, 1]) {
+        const y = top + (1 - value) * plotHeight;
+        const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+        line.setAttribute("x1", left); line.setAttribute("x2", width - right);
+        line.setAttribute("y1", y); line.setAttribute("y2", y);
+        line.setAttribute("class", "gridline"); svg.append(line);
+        const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+        text.setAttribute("x", 3); text.setAttribute("y", y + 3);
+        text.textContent = value.toFixed(2); svg.append(text);
+      }
+      const scores = [baselineScore, ...records.slice().reverse().map((item) => item.scoreAfter)];
+      const x = (index) => scores.length === 1 ? left : left + index * (width - left - right) / (scores.length - 1);
+      const y = (score) => top + (1 - score) * plotHeight;
+      const path = document.createElementNS("http://www.w3.org/2000/svg", "polyline");
+      path.setAttribute("points", scores.map((score, i) => `${x(i)},${y(score)}`).join(" "));
+      path.setAttribute("class", "scoreline"); svg.append(path);
+      scores.forEach((score, index) => {
+        const dot = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+        dot.setAttribute("cx", x(index)); dot.setAttribute("cy", y(score));
+        dot.setAttribute("r", "4"); dot.setAttribute("class", "dot");
+        const title = document.createElementNS("http://www.w3.org/2000/svg", "title");
+        title.textContent = `${index === 0 ? "Baseline" : `Decision ${index}`}: ${score.toFixed(4)}`;
+        dot.append(title); svg.append(dot);
+      });
+      const caption = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      caption.setAttribute("x", width / 2); caption.setAttribute("y", height - 4);
+      caption.setAttribute("text-anchor", "middle"); caption.textContent = "Baseline → decisions";
+      svg.append(caption);
+    }
+    function render(data) {
+      state = data;
+      renderProfile(data.profile);
+      renderHistory(data.decisions);
+      renderChart(data.decisions);
+      if (data.decisions.length && !selectedRecord) {
+        renderLatest(data.decisions[0]);
+      }
+    }
+    async function load() {
+      try {
+        const data = await api("/api/state");
+        if (!state) baselineScore = data.profile.compositeScore;
+        render(data);
+      } catch (error) {
+        $("#status").textContent = error.message;
+      }
+    }
+    async function resetSession(statusText = "Session reset") {
+      $("#status").textContent = "Applying profile…";
+      setControlsDisabled(true);
+      try {
+        const data = await api("/api/reset", { preset: $("#preset").value });
+        baselineScore = data.profile.compositeScore;
+        selectedRecord = null;
+        $("#latest").innerHTML = '<div class="empty">Run a request to see the policy gates light up.</div>';
+        renderFlowchart(null);
+        render(data);
+        $("#status").textContent = statusText;
+        return true;
+      } catch (error) {
+        $("#status").textContent = error.message;
+        return false;
+      } finally {
+        setControlsDisabled(false);
+      }
+    }
+    function setControlsDisabled(disabled) {
+      document.querySelectorAll("#preset, #reset, #run, #scenario, #loadScenario")
+        .forEach((control) => { control.disabled = disabled; });
+    }
+    $("#run").addEventListener("click", async () => {
+      $("#status").textContent = "Evaluating…";
+      setControlsDisabled(true);
+      try {
+        const request = {
+          userPrompt: $("#prompt").value,
+          currentCode: $("#currentCode").value
+        };
+        const draft = $("#aiDraft").value;
+        if (draft.length > 0) request.aiDraftCode = draft;
+        const result = await api("/api/decide", request);
+        renderLatest(result.decision);
+        render({ profile: result.profile, decisions: [result.decision, ...state.decisions].slice(0, 100) });
+        $("#status").textContent = "Decision recorded";
+      } catch (error) {
+        $("#status").textContent = error.message;
+      } finally {
+        setControlsDisabled(false);
+      }
+    });
+    $("#preset").addEventListener("change", () => {
+      void resetSession(`Profile set to ${$("#preset").selectedOptions[0].text}; history cleared`);
+    });
+    $("#reset").addEventListener("click", () => {
+      void resetSession();
+    });
+    const samples = {
+      "missing-colon": {
+        prompt: "Write a loop over orders",
+        code: "for order in orders\n    pass",
+        draft: "for order in orders:\n    print(order)"
+      },
+      indentation: {
+        prompt: "Check whether the order is active",
+        code: "if order.active:\npass",
+        draft: "if order.active:\n    print(order)"
+      },
+      keyword: {
+        prompt: "Check whether the order is active",
+        code: "if order.active:\n    pass\nelse if order.cancelled:\n    pass",
+        draft: "if order.active:\n    print('active')"
+      },
+      skeleton: {
+        prompt: "Write a function that filters active orders and sums totals",
+        code: "def total(orders):\n    pass",
+        draft: "def total(orders):\n    return sum(order.total for order in orders if order.active)"
+      },
+      "valid-block": {
+        prompt: "Write a function that filters active orders and sums totals",
+        code: "def total(orders):\n    for order in orders:\n        if order.active:\n            pass",
+        draft: "def total(orders):\n    return sum(order.total for order in orders if order.active)"
+      },
+      comprehension: {
+        prompt: "Write a function that filters active orders and sums totals",
+        code: "def total(orders):\n    return sum(order.total for order in orders if order.active)",
+        draft: "return 0"
+      },
+      cloze: {
+        prompt: "Show me an example",
+        code: "",
+        draft: 'if ready:\n    print("status: active")'
+      }
+    };
+    $("#loadScenario").addEventListener("click", async () => {
+      const sample = samples[$("#scenario").value];
+      if (!sample) {
+        $("#status").textContent = "Choose a quick example first";
+        return;
+      }
+      $("#prompt").value = sample.prompt;
+      $("#currentCode").value = sample.code;
+      $("#aiDraft").value = sample.draft;
+      $("#status").textContent = "Example loaded into editable fields";
+      if ($("#scenario").value === "cloze" && $("#preset").value !== "decaying") {
+        $("#preset").value = "decaying";
+        await resetSession("Decaying profile applied; example loaded");
+      }
+    });
+    $("#expandGraph").addEventListener("click", () => {
+      renderFlowchart(selectedRecord, "#flowchartExpanded");
+      $("#graphDialog").showModal();
+    });
+    $("#closeGraph").addEventListener("click", () => $("#graphDialog").close());
+    $("#graphDialog").addEventListener("click", (event) => {
+      if (event.target === $("#graphDialog")) $("#graphDialog").close();
+    });
+    renderFlowchart(null);
+    load();
+  </script>
+</body>
+</html>
