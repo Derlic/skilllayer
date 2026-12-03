@@ -25,9 +25,12 @@ Each entry: date, what was done, decisions made, and what is next.
 **Decisions**
 - 0017: skill is a hidden state inferred from performance; an explicit
   assumption, limits recorded.
+- 0018: skill means unaided ability; tracing measures taken without AI in
+  all conditions; task completion reported as aided performance; review
+  triggers recorded.
 
 **Next**
-- Is skill unaided ability? Then "evidence" (incl. open question 8a).
+- Define "evidence" (incl. open questions 8a and 8b).
 
 ---
 

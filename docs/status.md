@@ -84,8 +84,12 @@ In the user's words, summarised:
   performance (KLI), adopted as an explicit assumption with its limits
   recorded.
 
-Next definitions question: is skill *unaided* ability? Then "evidence"
-(including open question 8a), then the skill model (open questions 7–9).
+- **Decision 0018** accepted: skill means unaided ability; all tracing
+  measures answered without AI; task completion reported as aided
+  performance; three review triggers recorded.
+
+Next definitions question: "evidence" (including open questions 8a and 8b),
+then the skill model (open questions 7–9).
 Corbett & Anderson (1994) still to be read (lab copy timed out).
 
 Waiting on the user: raise open question 18 (does 0002, no ethics approval,

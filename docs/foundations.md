@@ -59,8 +59,12 @@ task types.*
 - **Skill:** a hidden (latent) state of the learner, never observed directly
   and inferred from performance on several tasks (decision 0017, following
   Koedinger et al., 2012). An assumption, not something the study tests.
-  Still open: whether skill means unaided ability, and how finely skills are
-  split (open question 10).
+  Skill means what the learner can do **without AI help** (decision 0018).
+  Still open: how finely skills are split (open question 10).
+
+- **Aided performance:** what the learner achieves with the AI at the
+  assistance level they were given, shown by task completion. Reported
+  separately from skill and descriptive only (decision 0018).
 
 *Still to define precisely: evidence.*
 
@@ -83,6 +87,9 @@ Settled so far:
   evidence (0011, 0012).
 - All conditions answer the same in-tool tracing checkpoints; only SkillLayer
   uses them to adjust assistance (0013).
+- All tracing measures (pre-test, checkpoints, post-test) are answered
+  without AI in every condition; task completion is reported as aided
+  performance (0018).
 - Assistance levels enforced by prompt plus output filter; a sample of
   replies audited afterwards and the violation rate reported (0015).
 
@@ -100,6 +107,8 @@ Settled so far:
 - Skill is assumed to be a single hidden state that both the in-tool
   checkpoints and the tracing test reflect (decision 0017). The study does
   not test this; a "no" to the SQ may come from this assumption failing.
+- Learners will have AI in practice; why unaided tracing skill matters must
+  be argued, not assumed (decision 0018). Review triggers are listed there.
 - In-tool checkpoints may show momentary performance after AI help rather
   than skill (open question 8a).
 
