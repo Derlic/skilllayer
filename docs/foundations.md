@@ -20,7 +20,13 @@ unshown.*
 
 Settled so far (decision 0007): the claim compares SkillLayer with a fixed,
 non-adaptive restriction and with unrestricted AI. It can claim "better than",
-not "necessary".
+not "necessary". The primary outcome is a non-syntax skill (still to be
+chosen); syntax is a secondary outcome (decision 0008).
+
+Working draft, not agreed: *Learners whose AI assistance is adjusted to
+evidence of their skill by SkillLayer form more [primary skill] than learners
+given a fixed restriction on AI assistance or unrestricted AI assistance,
+while completing a comparable number of tasks.*
 
 *The single claim the dissertation makes, phrased so the evaluation could
 prove it wrong.*

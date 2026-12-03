@@ -48,12 +48,15 @@ In the user's words, summarised:
   decay of existing skill is a hypothesis for future work.
 - **Decision 0007** accepted: three conditions (SkillLayer, fixed
   restriction, unrestricted AI).
+- **Decision 0008** accepted: primary outcome is a non-syntax skill (to be
+  chosen), syntax is secondary.
 - Started `docs/progress-log.md`, one entry per session.
 
 ## Next
 
-Word the claim itself (open question 2), now that the comparison is fixed.
-Then the user group (3), which 0006 points towards learners.
+Choose the primary-outcome skill (open question 13); it blocks the final
+wording of the claim (2). Then the user group (3), which 0006 points towards
+learners.
 
 ## Side issue
 

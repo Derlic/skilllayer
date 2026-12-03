@@ -28,6 +28,9 @@ Each entry: date, what was done, decisions made, and what is next.
   claim.
 - 0006: "skill erosion" means failure to form skill; decay is future work.
 - 0007: three conditions (SkillLayer, fixed restriction, unrestricted AI).
+- 0008: primary outcome is a non-syntax skill (to be chosen); syntax is
+  secondary.
 
 **Next**
-- Word the claim (open question 2), then the user group (open question 3).
+- Choose the primary-outcome skill (open question 13), then word the claim
+  (2), then the user group (3).

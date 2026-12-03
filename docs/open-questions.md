@@ -22,8 +22,9 @@ move it into a decision record and delete it here.
    tests in decision 0004. What would count as observable evidence of
    algorithmic skill that is attributable to the developer?
 13. **Which non-syntax skill tests the core?** Decision 0004 requires one
-   before the data structure is fixed; "predict the output" is the current
-   candidate.
+   before the data structure is fixed, and decision 0008 makes it the
+   primary outcome of the claim. "Predict the output" is the current
+   candidate. Blocks the final wording of the claim.
 14. **Source for the Q-matrix idea** (mapping each observation to the skills
    it counts towards). Claude to find and verify; until then [UNVERIFIED].
 
