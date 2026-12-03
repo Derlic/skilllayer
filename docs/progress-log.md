@@ -26,7 +26,7 @@ Each entry: date, what was done, decisions made, and what is next.
   dimensions.
 - 0005: the problem is skill erosion; code quality is a consequence, not a
   claim.
+- 0006: "skill erosion" means failure to form skill; decay is future work.
 
 **Next**
-- Define "skill erosion": failure to form, decay of existing skill, or both.
-- Then the claim (open question 2) and the user group (open question 3).
+- The claim (open question 2), then the user group (open question 3).

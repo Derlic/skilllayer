@@ -44,13 +44,14 @@ In the user's words, summarised:
   non-overlapping skills; three tests for adding a dimension.
 - **Decision 0005** accepted: the problem is skill erosion; code quality is
   discussed as a possible consequence, not claimed or measured.
+- **Decision 0006** accepted: "skill erosion" means failure to form skill;
+  decay of existing skill is a hypothesis for future work.
 - Started `docs/progress-log.md`, one entry per session.
 
 ## Next
 
-Define "skill erosion": failure to form skill while learning with AI, decay
-of skill already held, or both (ties to open question 4). Then the claim (2),
-then the user group (3).
+The claim (open question 2), then the user group (3), which 0006 points
+towards learners.
 
 ## Side issue
 

@@ -28,4 +28,5 @@ decision record, if evidence for it is found and the scope allows.
   a finding.
 - "Skill erosion" still needs a precise meaning: failure to *form* skill
   while learning with AI, decay of skill already held, or both. The current
-  evidence covers formation only (open question 4).
+  evidence covers formation only (open question 4). Settled by 0006:
+  failure to form.

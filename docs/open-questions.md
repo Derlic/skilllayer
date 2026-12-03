@@ -10,12 +10,11 @@ move it into a decision record and delete it here.
 3. **Who is the user?** Students, junior developers, anyone? This decides the
    tasks, the baseline and who you recruit. Current leaning: students for the
    first version, with the aim of being usable by working developers later.
-   Not yet decided.
+   Not yet decided, but decision 0006 (failure to form) points to learners.
 4. **Is skill decay over time supported by evidence?** The verified sources
    cover skill *formation* (Shen & Tamkin, 2026), not decay of existing skill.
-   Either find a source or present decay as a hypothesis. Decision 0005 makes
-   this sharper: "skill erosion" must be defined as failure to form, decay,
-   or both.
+   Decision 0006 puts decay out of scope for now and treats it as a
+   hypothesis; a source would be needed to bring it back in.
 
 ## Skill dimensions
 

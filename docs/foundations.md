@@ -8,7 +8,9 @@ prompts and are removed when the section is written.
 
 Settled so far (decision 0005): the problem is skill erosion through reliance
 on AI coding assistance. Code-quality erosion is discussed as a possible
-consequence only.
+consequence only. "Skill erosion" means failure to form skill while learning
+or practising with AI help (decision 0006); decay of skill already held is a
+hypothesis for future work.
 
 *What goes wrong when developers use AI coding assistants, for whom, and what
 is the evidence? Separate what is shown by studies from what is plausible but
