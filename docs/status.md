@@ -60,9 +60,11 @@ In the user's words, summarised:
 
 ## Next
 
-Check with the supervisor whether decision 0002 (no ethics approval) still
-holds now that the study is a three-condition experiment (open question 18).
-This is waiting on the user.
+The research question (`foundations.md` §3), then definitions (§5).
+
+Waiting on the user: raise open question 18 (does 0002, no ethics approval,
+still hold?) with the supervisor at the next meeting. Foundations work
+carries on meanwhile.
 
 ## Side issue
 

@@ -37,5 +37,6 @@ Each entry: date, what was done, decisions made, and what is next.
   course; pre-test of tracing skill.
 
 **Next**
-- Check with the supervisor whether the no-ethics-approval decision (0002)
-  still holds (open question 18).
+- The research question, then definitions.
+- At the next supervisor meeting: does decision 0002 (no ethics approval)
+  still hold (open question 18)?
