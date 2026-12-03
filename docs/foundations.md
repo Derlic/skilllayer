@@ -33,6 +33,10 @@ separately in the evaluation.*
 
 ## 4. Scope and non-goals
 
+Settled so far: Python (decision 0001); users are students who have completed
+one introductory Python course, with prior tracing skill measured by a
+pre-test (decision 0011). Working developers are future work.
+
 *What SkillLayer does and deliberately does not do. Language, IDE, user group,
 task types.*
 

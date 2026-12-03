@@ -54,11 +54,15 @@ In the user's words, summarised:
   debugging is a future dimension.
 - **Decision 0010** accepted: the claim (see `foundations.md` §2); task
   completion is reported, not claimed.
+- **Decision 0011** accepted: users are students who have completed one
+  introductory Python course; pre-test of tracing skill in every condition.
 - Started `docs/progress-log.md`, one entry per session.
 
 ## Next
 
-The user group (open question 3), which 0006 points towards learners.
+Check with the supervisor whether decision 0002 (no ethics approval) still
+holds now that the study is a three-condition experiment (open question 18).
+This is waiting on the user.
 
 ## Side issue
 

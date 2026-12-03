@@ -33,6 +33,9 @@ Each entry: date, what was done, decisions made, and what is next.
 - 0009: primary outcome is code reading and tracing; debugging is future
   work.
 - 0010: the claim; task completion reported, not claimed.
+- 0011: users are students who have completed one introductory Python
+  course; pre-test of tracing skill.
 
 **Next**
-- The user group (open question 3).
+- Check with the supervisor whether the no-ethics-approval decision (0002)
+  still holds (open question 18).

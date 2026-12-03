@@ -5,10 +5,6 @@ move it into a decision record and delete it here.
 
 ## Foundations
 
-3. **Who is the user?** Students, junior developers, anyone? This decides the
-   tasks, the baseline and who you recruit. Current leaning: students for the
-   first version, with the aim of being usable by working developers later.
-   Not yet decided, but decision 0006 (failure to form) points to learners.
 4. **Is skill decay over time supported by evidence?** The verified sources
    cover skill *formation* (Shen & Tamkin, 2026), not decay of existing skill.
    Decision 0006 puts decay out of scope for now and treats it as a
@@ -56,6 +52,10 @@ move it into a decision record and delete it here.
 16. **What if recruitment falls short of three conditions?** Decide in
     advance which condition is dropped, so the choice is not made after
     seeing the data. Needs a rough participant estimate first.
+18. **Does decision 0002 (no ethics approval) still hold?** It was agreed
+    with the supervisor as "minimal-risk user testing". The study is now a
+    three-condition controlled experiment with students, pre/post tests, and
+    one condition expected to learn less. Your call, with the supervisor.
 
 ## Practical
 
