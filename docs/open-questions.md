@@ -30,7 +30,7 @@ move it into a decision record and delete it here.
    arguably where AI help does the least harm. A viva examiner may ask why you
    protect the skill that matters least. Partly answered by decision 0004:
    syntax is a pilot for a skill-agnostic core, not the end goal.
-7. **What does "syntax competence" mean?** Knowing the rules of one language?
+7. **What does "syntax skill" mean?** Knowing the rules of one language?
    Writing code that parses first time? Reading syntax correctly?
 8. **What counts as evidence?** If the AI writes the code, what observable
    behaviour still tells you about the developer's syntax skill?

@@ -53,8 +53,10 @@ task types.*
   the AI does, from explaining concepts to writing the full solution
   (decision 0014). Number of levels and boundaries not yet fixed.
 
-*Precise meanings for the terms the dissertation relies on: skill, competence,
-evidence, assistance level, governance.*
+- Terms (decision 0016): "skill" only, never "competence"; no "governance" —
+  SkillLayer *regulates AI assistance* for an individual learner.
+
+*Still to define precisely: skill, evidence.*
 
 ## 6. Skill model (starting with syntax)
 
@@ -62,7 +64,7 @@ Settled so far (decision 0004): a skill-agnostic core of observation →
 estimate → policy, piloted on syntax; each observation is mapped explicitly to
 the skill(s) it counts towards; new dimensions must pass three tests.
 
-*What syntax competence is, what observable evidence counts toward it, how the
+*What syntax skill is, what observable evidence counts toward it, how the
 estimate is updated, and how it decides the assistance permitted.*
 
 ## 7. Evaluation

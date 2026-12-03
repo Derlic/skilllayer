@@ -64,12 +64,14 @@ In the user's words, summarised:
   the AI does, on an ordered scale.
 - **Decision 0015** accepted: levels enforced by prompt plus output filter;
   replies audited and violation rate reported.
+- **Decision 0016** accepted: use "skill", not "competence"; drop
+  "governance" (SkillLayer regulates AI assistance).
 - Started `docs/progress-log.md`, one entry per session.
 
 ## Next
 
-The remaining definitions (`foundations.md` §5): which core terms the
-dissertation uses, and what each means.
+Define "skill" and "evidence" precisely (`foundations.md` §5). Then the skill
+model questions (open questions 7–9).
 
 Waiting on the user: raise open question 18 (does 0002, no ethics approval,
 still hold?) with the supervisor at the next meeting. Foundations work
