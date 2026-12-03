@@ -28,8 +28,15 @@ alternatives tested, not that SkillLayer is necessary (0007).
 
 ## 3. Research question
 
-*Derived from the claim. Include sub-questions only if each is answered
-separately in the evaluation.*
+> **RQ.** Does adjusting AI assistance to evidence of a learner's skill lead
+> to more code reading and tracing skill than a fixed restriction or
+> unrestricted AI assistance?
+
+> **SQ.** Does SkillLayer's in-tool estimate of tracing skill agree with an
+> independent tracing test?
+
+(Decision 0012.) The SQ separates a wrong estimate from a policy that does not
+help, if the answer to the RQ is "no".
 
 ## 4. Scope and non-goals
 

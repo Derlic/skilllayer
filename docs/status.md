@@ -56,11 +56,14 @@ In the user's words, summarised:
   completion is reported, not claimed.
 - **Decision 0011** accepted: users are students who have completed one
   introductory Python course; pre-test of tracing skill in every condition.
+- **Decision 0012** accepted: research question plus one sub-question on
+  whether the in-tool estimate agrees with an independent tracing test.
 - Started `docs/progress-log.md`, one entry per session.
 
 ## Next
 
-The research question (`foundations.md` §3), then definitions (§5).
+Whether in-tool tracing checkpoints confound the comparison (raised by
+Claude, not yet decided), then definitions (§5).
 
 Waiting on the user: raise open question 18 (does 0002, no ethics approval,
 still hold?) with the supervisor at the next meeting. Foundations work

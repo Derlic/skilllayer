@@ -35,8 +35,11 @@ Each entry: date, what was done, decisions made, and what is next.
 - 0010: the claim; task completion reported, not claimed.
 - 0011: users are students who have completed one introductory Python
   course; pre-test of tracing skill.
+- 0012: research question plus a sub-question on the estimate's agreement
+  with an independent test.
 
 **Next**
-- The research question, then definitions.
+- Whether in-tool tracing checkpoints confound the comparison, then
+  definitions.
 - At the next supervisor meeting: does decision 0002 (no ethics approval)
   still hold (open question 18)?
