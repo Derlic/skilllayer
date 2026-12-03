@@ -20,9 +20,14 @@ move it into a decision record and delete it here.
 
 ## Skill dimensions
 
-5. **Is "algorithms" a good second dimension?** What would count as
-   observable evidence of algorithmic skill, and is it separable from syntax
-   in practice?
+5. **Is "algorithms" a good second dimension?** Judge it against the three
+   tests in decision 0004. What would count as observable evidence of
+   algorithmic skill that is attributable to the developer?
+13. **Which non-syntax skill tests the core?** Decision 0004 requires one
+   before the data structure is fixed; "predict the output" is the current
+   candidate.
+14. **Source for the Q-matrix idea** (mapping each observation to the skills
+   it counts towards). Claude to find and verify; until then [UNVERIFIED].
 
 ## The syntax skill
 
@@ -30,7 +35,8 @@ move it into a decision record and delete it here.
    observable (compiler and parser errors, edits). Against: the motivating
    evidence points at debugging and conceptual understanding, and syntax is
    arguably where AI help does the least harm. A viva examiner may ask why you
-   protect the skill that matters least.
+   protect the skill that matters least. Partly answered by decision 0004:
+   syntax is a pilot for a skill-agnostic core, not the end goal.
 7. **What does "syntax competence" mean?** Knowing the rules of one language?
    Writing code that parses first time? Reading syntax correctly?
 8. **What counts as evidence?** If the AI writes the code, what observable

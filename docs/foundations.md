@@ -32,6 +32,10 @@ evidence, assistance level, governance.*
 
 ## 6. Skill model (starting with syntax)
 
+Settled so far (decision 0004): a skill-agnostic core of observation →
+estimate → policy, piloted on syntax; each observation is mapped explicitly to
+the skill(s) it counts towards; new dimensions must pass three tests.
+
 *What syntax competence is, what observable evidence counts toward it, how the
 estimate is updated, and how it decides the assistance permitted.*
 

@@ -36,24 +36,14 @@ In the user's words, summarised:
 - Mutually exclusive skills are not achievable; what must be explicit is the
   mapping from each observation to the skill(s) it counts towards.
 
-## Waiting on the user: proposed decision 0004
+## Settled this session
 
-Not yet agreed. If accepted, record it as
-`docs/decisions/0004-skill-agnostic-core-and-dimension-test.md`:
+- **Decision 0004** accepted: skill-agnostic core (observation → estimate →
+  policy), piloted on syntax, tested against one non-syntax skill before the
+  data structure is fixed; explicit observation-to-skill mapping instead of
+  non-overlapping skills; three tests for adding a dimension.
 
-1. **Syntax is the pilot dimension** for a core model that does not depend on
-   any one skill: *observation* (skill, pass/fail, time, source) → *estimate*
-   (per skill, per developer) → *policy* (estimate → assistance level).
-2. **The core is tested against one non-syntax skill** (for example a
-   "predict the output" checkpoint) before its data structure is fixed.
-3. **No MECE requirement on skills.** Instead, each observation is mapped
-   explicitly to the skill(s) it counts towards (cf. the knowledge-tracing
-   "Q-matrix" [UNVERIFIED: find and check a source]).
-4. **A dimension is added only if it passes three tests:** observable and
-   attributable to the developer rather than the AI; changes the policy;
-   relevant to the problem (source or clear argument).
-
-## Next after that
+## Next
 
 The foundations questions, one at a time: the problem (open question 1), then
 the claim (2), then the user group (3).
